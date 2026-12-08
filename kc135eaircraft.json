@@ -1,5 +1,5 @@
 [{
-  "comment": "// KC-135E",
+  "comment": "// KC-135E (based on B720 json)",
   "mass": 100000,
   "dragFactor": 3.6,
   "tensorFactor": 0.0099,
@@ -117,24 +117,6 @@
       "animations": [
         {"type": "justhide", "value": "view", "eq": "cockpit"}
       ]
-    },
-    {
-      "name": "pfd1",
-      "model": "/models/gauges/glassPanel/glassPanel.gltf",
-      "include": "3d-BoeingPFD",
-      "parent": "cockpit",
-      "scale": [0.14, 0.14, 0.14],
-      "rotation": [0, 0, 0],
-      "position": [-0.327725, 17.6487, -0.190797]
-    },
-    {
-      "name": "pfd2",
-      "model": "/models/gauges/glassPanel/glassPanel.gltf",
-      "include": "3d-BoeingPFD",
-      "parent": "cockpit",
-      "scale": [0.14, 0.14, 0.14],
-      "rotation": [0, 0, 0],
-      "position": [0.327725, 17.6487, -0.190797]
     },
     {
       "name": "leftwing",
@@ -513,245 +495,152 @@
       ]
     },
     {
-      "name": "cockpit",
-      "model": "cockpit.glb",
+      "name": "cockpitRoot",
+      "model": "cockpit720.glb",
       "animations": [
         {"type": "hide", "value": "view", "notEq": "cockpit"}
       ]
     },
     {
-      "name": "flaps_indicator",
+      "name": "3d-attitude-jet",
+      "include": "3d-attitude-jet2",
+      "parent": "cockpitRoot",
       "type": "none",
-      "node": "flaps_indicator",
-      "parent": "cockpit",
-      "animations": [
-        {
-          "type": "rotate",
-          "axis": "Y",
-          "function": "{return Math.sqrt(geofs.animation.values['flapsPosition']) * 40;}",
-          "ratio": -1
-        }
-      ]
+      "position": [-0.415638, 16.46, 0.33],
+      "rotation": [0, 0, 0],
+      "scale": [1.2, 1.2, 1.2]
     },
     {
-      "name": "trim_wheel_1",
-      "node": "trim_wheel_1",
-      "parent": "cockpit",
-      "animations": [
-        {"type": "rotate", "axis": "Z", "value": "trim", "ratio": -2378}
-      ]
-    },
-    {
-      "name": "trim_wheel_2",
-      "node": "trim_wheel_2",
-      "parent": "cockpit",
-      "animations": [
-        {"type": "rotate", "axis": "Z", "value": "trim", "ratio": 2378}
-      ]
-    },
-    {
-      "name": "stick_left",
-      "node": "stick_left",
-      "parent": "cockpit",
-      "animations": [
-        {"type": "rotate", "axis": "Z", "value": "rawPitch", "ratio": -20}
-      ]
-    },
-    {
-      "name": "yoke_left",
-      "node": "yoke_left",
-      "parent": "cockpit",
-      "animations": [
-        {"type": "rotate", "axis": "X", "value": "roll", "ratio": 40}
-      ]
-    },
-    {
-      "name": "left_rudder_pedal_1",
-      "node": "left_rudder_pedal_1",
-      "parent": "cockpit",
-      "animations": [
-        {"type": "translate", "axis": "X", "value": "yaw", "ratio": -0.1}
-      ]
-    },
-    {
-      "name": "left_rudder_pedal_2 ",
-      "node": "left_rudder_pedal_2",
-      "parent": "cockpit",
-      "animations": [
-        {"type": "translate", "axis": "X", "value": "yaw", "ratio": 0.1}
-      ]
-    },
-    {
-      "name": "right_rudder_pedal_1",
-      "node": "right_rudder_pedal_1",
-      "parent": "cockpit",
-      "animations": [
-        {"type": "translate", "axis": "X", "value": "yaw", "ratio": -0.1}
-      ]
-    },
-    {
-      "name": "r_rudder_pedal_2",
-      "node": "r_rudder_pedal_2",
-      "parent": "cockpit",
-      "animations": [
-        {"type": "translate", "axis": "X", "value": "yaw", "ratio": 0.1}
-      ]
-    },
-    {
-      "name": "tiller",
+      "name": "3d-mach-jet",
+      "include": "3d-ias-high",
+      "parent": "cockpitRoot",
       "type": "none",
-      "node": "tiller",
-      "parent": "cockpit",
-      "animations": [
-        {
-          "type": "rotate",
-          "axis": "Y",
-          "function": "{return geofs.animation.values['groundContact'] ? geofs.animation.values['yaw'] : 0}",
-          "ratio": 60
-        }
-      ]
+      "position": [-0.535638, 16.47, 0.33],
+      "rotation": [0, 0, 0],
+      "scale": [1, 1, 1]
     },
     {
-      "name": "tiller2",
+      "name": "3d-hsi",
+      "include": "3d-hsi",
+      "parent": "cockpitRoot",
       "type": "none",
-      "node": "tiller2",
-      "parent": "cockpit",
-      "animations": [
-        {
-          "type": "rotate",
-          "axis": "Y",
-          "function": "{return geofs.animation.values['groundContact'] ? geofs.animation.values['yaw'] : 0}",
-          "ratio": 60
-        }
-      ]
+      "position": [-0.415638, 16.47, 0.22],
+      "rotation": [0, 0, 0],
+      "scale": [1, 1, 1]
     },
     {
-      "name": "stick_right",
-      "node": "stick_right",
-      "parent": "cockpit",
-      "animations": [
-        {"type": "rotate", "axis": "Z", "value": "rawPitch", "ratio": -20}
-      ]
-    },
-    {
-      "name": "yoke_right",
+      "name": "3d-attitude-jet2",
+      "include": "3d-attitude-jet2",
+      "parent": "cockpitRoot",
       "type": "none",
-      "node": "yoke_right",
-      "parent": "cockpit",
-      "animations": [
-        {"type": "rotate", "axis": "X", "value": "roll", "ratio": 40}
-      ]
+      "position": [0.435638, 16.46, 0.33],
+      "rotation": [0, 0, 0],
+      "scale": [1.2, 1.2, 1.2]
     },
     {
-      "name": "throttle_1",
+      "name": "3d-mach-jet2",
+      "include": "3d-ias-high",
+      "parent": "cockpitRoot",
       "type": "none",
-      "node": "throttle_1",
-      "parent": "cockpit",
-      "animations": [
-        {"type": "rotate", "axis": "X", "value": "throttle", "ratio": -45, "min": 0.001}
-      ]
+      "position": [0.325638, 16.47, 0.33],
+      "rotation": [0, 0, 0],
+      "scale": [1, 1, 1]
     },
     {
-      "name": "thrust 2",
-      "node": "thrust 2",
-      "parent": "cockpit",
-      "animations": [
-        {"type": "rotate", "axis": "Z", "value": "throttle", "ratio": 45, "min": 0.001}
-      ]
-    },
-    {
-      "name": "Empty",
-      "node": "Empty",
-      "parent": "cockpit",
-      "animations": [
-        {"type": "rotate", "axis": "Z", "value": "throttle", "ratio": 50, "min": -1, "max": 0.001}
-      ]
-    },
-    {
-      "name": "reverse_2",
+      "name": "3d-hsi2",
+      "include": "3d-hsi",
+      "parent": "cockpitRoot",
       "type": "none",
-      "node": "reverse_2",
-      "parent": "cockpit",
+      "position": [0.435638, 16.47, 0.22],
+      "rotation": [0, 0, 0],
+      "scale": [1, 1, 1]
+    },
+    {
+      "name": "yokeBarL",
+      "node": "yokeBarNodeL",
+      "parent": "cockpitRoot",
       "animations": [
-        {"type": "rotate", "axis": "X", "value": "throttle", "ratio": 100, "min": -1, "max": 0.001}
+        {"type": "rotate", "axis": "Z", "value": "pitch", "ratio": -20}
       ]
     },
     {
-      "name": "cutoff_1",
-      "type": "none",
-      "node": "cutoff",
-      "parent": "cockpit",
+      "name": "yokeBarR",
+      "node": "yokeBarNodeR",
+      "parent": "cockpitRoot",
       "animations": [
-        {"type": "rotate", "axis": "Y", "value": "enginesOn", "ratio": 30}
+        {"type": "rotate", "axis": "Z", "value": "pitch", "ratio": -20}
       ]
     },
     {
-      "name": "cutoff_2",
-      "type": "none",
-      "node": "cutoff_2",
-      "parent": "cockpit",
+      "name": "yokeHandleL",
+      "node": "yokeHandleNodeL",
+      "parent": "cockpitRoot",
       "animations": [
-        {"type": "rotate", "axis": "X", "value": "enginesOn", "ratio": 30}
+        {"type": "rotate", "axis": "X", "value": "roll", "ratio": -30}
       ]
     },
     {
-      "name": "ab",
-      "node": "ab",
-      "parent": "cockpit",
+      "name": "yokeHandleR",
+      "node": "yokeHandleNodeR",
+      "parent": "cockpitRoot",
       "animations": [
-        {"type": "rotate", "axis": "Z", "value": "airbrakesPosition", "ratio": -50}
+        {"type": "rotate", "axis": "X", "value": "roll", "ratio": -30}
       ]
     },
     {
-      "name": "flaplever",
-      "node": "flaplever",
-      "parent": "cockpit",
+      "name": "throttleL",
+      "node": "throttleLNode",
+      "parent": "cockpitRoot",
       "animations": [
-        {"type": "rotate", "axis": "Y", "value": "flapsPosition", "ratio": 26}
+        {"type": "rotate", "axis": "Z", "value": "smoothThrottle", "ratio": 80, "min": 0.0001}
       ]
     },
     {
-      "name": "trim",
-      "type": "none",
-      "node": "trim",
-      "parent": "cockpit",
+      "name": "throttleR",
+      "node": "throttleRNode",
+      "parent": "cockpitRoot",
       "animations": [
-        {"type": "rotate", "axis": "X", "value": "trim", "ratio": -4320}
+        {"type": "rotate", "axis": "Z", "value": "smoothThrottle", "ratio": 80, "min": 0.0001}
       ]
     },
     {
-      "name": "gear_indicator_1",
-      "type": "none",
-      "node": "gear_indicator_1",
-      "parent": "cockpit",
+      "name": "revL",
+      "node": "revNodeL",
+      "parent": "cockpitRoot",
       "animations": [
-        {"type": "show", "value": "gearPosition", "lt": 1}
+        {"type": "rotate", "axis": "Z", "value": "smoothThrottle", "ratio": 60, "max": 0.0001}
       ]
     },
     {
-      "name": "gear_indicator_2",
-      "type": "none",
-      "node": "gear_indicator_2",
-      "parent": "cockpit",
+      "name": "revR",
+      "node": "revNodeR",
+      "parent": "cockpitRoot",
       "animations": [
-        {"type": "show", "value": "gearPosition", "lt": 0.01}
+        {"type": "rotate", "axis": "Z", "value": "smoothThrottle", "ratio": 60, "max": 0.0001}
       ]
     },
     {
-      "name": "gear_lever",
-      "node": "gear_lever",
-      "parent": "cockpit",
+      "name": "gearLever",
+      "node": "gearLever",
+      "parent": "cockpitRoot",
       "animations": [
-        {"type": "rotate", "axis": "Z", "value": "gearPosition", "ratio": -85}
+        {"type": "rotate", "axis": "X", "value": "gearTarget", "ratio": 45}
       ]
     },
     {
-      "name": "parking_brake",
-      "type": "none",
-      "node": "parking_brake",
-      "parent": "cockpit",
+      "name": "flapLever",
+      "node": "flapsHandle",
+      "parent": "cockpitRoot",
       "animations": [
-        {"type": "rotate", "axis": "Z", "value": "parkingBrake", "ratio": -45}
+        {"type": "rotate", "axis": "Z", "value": "flapsTarget", "ratio": -10}
+      ]
+    },
+    {
+      "name": "spLever",
+      "node": "spoilerHandle",
+      "parent": "cockpitRoot",
+      "animations": [
+        {"type": "rotate", "axis": "Z", "value": "airbrakesTarget", "ratio": -45}
       ]
     },
     {
@@ -920,8 +809,8 @@
     {
       "name": "engine1",
       "type": "engine",
-      "thrust": 106240,
-      "reverseThrust": 65000,
+      "thrust": 96240,
+      "reverseThrust": 45000,
       "forceDirection": "Y",
       "contrail": true,
       "points": {"forceSourcePoint": [-12.8, 0, -1.75743], "contrailAnchor": [-12.8, -29, -1.75743]}
@@ -929,8 +818,8 @@
     {
       "name": "engine2",
       "type": "engine",
-      "thrust": 106240,
-      "reverseThrust": 65000,
+      "thrust": 96240,
+      "reverseThrust": 45000,
       "forceDirection": "Y",
       "contrail": true,
       "points": {"forceSourcePoint": [-5.8, 0, -1.75743], "contrailAnchor": [-5.8, -29, -1.75743]}
@@ -939,42 +828,63 @@
       "name": "fan_left",
       "node": "fan_left.001",
       "animations": [
-        {"type": "rotate", "axis": "Y", "value": "prop", "ratio": -1}
+        {"type": "rotate", "axis": "X", "value": "prop", "ratio": -1}
       ]
     },
     {
       "name": "fan_r",
       "node": "fan_left.002",
       "animations": [
-        {"type": "rotate", "axis": "Y", "value": "prop", "ratio": -1}
+        {"type": "rotate", "axis": "X", "value": "prop", "ratio": -1}
       ]
     },
     {
       "name": "fan_3",
       "node": "fan_left.003",
       "animations": [
-        {"type": "rotate", "axis": "Y", "value": "prop", "ratio": -1}
+        {"type": "rotate", "axis": "X", "value": "prop", "ratio": -1}
       ]
     },
     {
       "name": "fan_4",
       "node": "fan_left.004",
       "animations": [
-        {"type": "rotate", "axis": "Y", "value": "prop", "ratio": -1}
+        {"type": "rotate", "axis": "X", "value": "prop", "ratio": -1}
       ]
     },
     {
-      "name": "reverse_left",
+      "name": "reverse-left",
       "node": "reverse-left",
       "animations": [
-        {"type": "translate", "axis": [0, 1, 0], "value": "thrust", "min": -50000, "max": 1, "ratio": 2e-06}
+        {"type": "translate", "axis": [0, 1, 0], "value": "thrust", "min": -50000, "max": 1, "ratio": 3e-06}
+      ]
+    },
+    {
+      "name": "reverse-left.001",
+      "node": "reverse-left.001",
+      "animations": [
+        {"type": "translate", "axis": [0, 1, 0], "value": "thrust", "min": -50000, "max": 1, "ratio": 3e-06}
+      ]
+    },
+    {
+      "name": "reverse-left.002",
+      "node": "reverse-left.002",
+      "animations": [
+        {"type": "translate", "axis": [0, 1, 0], "value": "thrust", "min": -50000, "max": 1, "ratio": 3e-06}
+      ]
+    },
+    {
+      "name": "reverse-left.003",
+      "node": "reverse-left.003",
+      "animations": [
+        {"type": "translate", "axis": [0, 1, 0], "value": "thrust", "min": -50000, "max": 1, "ratio": 3e-06}
       ]
     },
     {
       "name": "engine3",
       "type": "engine",
-      "thrust": 106240,
-      "reverseThrust": 65000,
+      "thrust": 96240,
+      "reverseThrust": 45000,
       "forceDirection": "Y",
       "contrail": true,
       "points": {"forceSourcePoint": [5.8, 0, -1.75743], "contrailAnchor": [5.8, -29, -1.75743]}
@@ -982,32 +892,11 @@
     {
       "name": "engine4",
       "type": "engine",
-      "thrust": 106240,
-      "reverseThrust": 65000,
+      "thrust": 96240,
+      "reverseThrust": 45000,
       "forceDirection": "Y",
       "contrail": true,
       "points": {"forceSourcePoint": [12.8, 0, -1.75743], "contrailAnchor": [12.8, -29, -1.75743]}
-    },
-    {
-      "name": "reverse_right",
-      "node": "reverse-left.001",
-      "animations": [
-        {"type": "translate", "axis": [0, 1, 0], "value": "thrust", "min": -50000, "max": 1, "ratio": 2e-06}
-      ]
-    },
-    {
-      "name": "reverse_2",
-      "node": "reverse-left.002",
-      "animations": [
-        {"type": "translate", "axis": [0, 1, 0], "value": "thrust", "min": -50000, "max": 1, "ratio": 2e-06}
-      ]
-    },
-    {
-      "name": "reverse_3",
-      "node": "reverse-left.003",
-      "animations": [
-        {"type": "translate", "axis": [0, 1, 0], "value": "thrust", "min": -50000, "max": 1, "ratio": 2e-06}
-      ]
     },
     {
       "name": "boom",
@@ -1083,15 +972,15 @@
   "sounds": [
     {
       "id": "rpm1",
-      "file": "sounds/737/rpm0.ogg",
+      "file": "https://138772948-227015667470610340.preview.editmysite.com/uploads/1/3/8/7/138772948/jt8d_hum_low.mp3",
       "effects": {
-        "volume": {"value": "rpm", "ramp": [800, 950, 2500, 3500]},
+        "volume": {"value": "rpm", "ramp": [800, 950, 20000, 20000]},
         "pitch": {"value": "rpm", "ramp": [0, 20000, 20000, 20000], "ratio": 1, "offset": 1}
       }
     },
     {
       "id": "rpm2",
-      "file": "sounds/737/rpm1.ogg",
+      "file": "https://138772948-227015667470610340.preview.editmysite.com/uploads/1/3/8/7/138772948/md80_spool.mp3",
       "effects": {
         "volume": {"value": "rpm", "ramp": [1000, 2500, 10000, 10000]},
         "pitch": {"value": "rpm", "ramp": [0, 20000, 20000, 20000], "ratio": 1.5, "offset": 1}
@@ -1099,10 +988,17 @@
     },
     {
       "id": "rpm3",
-      "file": "sounds/737/rpm2.ogg",
+      "file": "https://138772948-227015667470610340.preview.editmysite.com/uploads/1/3/8/7/138772948/737enghighestcab.mp3",
       "effects": {
-        "volume": {"value": "rpm", "ramp": [6000, 20000, 20000, 20000]},
+        "volume": {"value": "rpm", "ramp": [2000, 10000, 20000, 20000]},
         "pitch": {"value": "rpm", "ramp": [1000, 20000, 20000, 20000], "ratio": 1, "offset": 1}
+      }
+    },
+    {
+      "id": "reverse",
+      "file": "https://138772948-227015667470610340.preview.editmysite.com/uploads/1/3/8/7/138772948/jt3d_revrs_nr2.mp3",
+      "effects": {
+        "volume": {"value": "throttle", "ratio": -1, "fmax": 0, "fmin": -1}
       }
     },
     {
@@ -1125,7 +1021,7 @@
   ],
   "cameras": {
     "follow": {"distance": 60},
-    "cockpit": {"position": [-0.305638, 16.9945, 0.043806], "orientation": [0, -12, 0], "FOV": 1.5},
+    "cockpit": {"position": [-0.405638, 15.8, 0.7], "orientation": [0, -12, 0], "FOV": 1.5},
     "Bottom": {"position": [0, -7.86795, -3.73692], "orientation": [0, -90, 0]},
     "Left wing": {"position": [-1.7518, -6.22489, -0.196912], "orientation": [-80, -10, 0]},
     "engine R": {"position": [2.12071, 5.38596, -0.148502], "orientation": [116, -4, 0]},
