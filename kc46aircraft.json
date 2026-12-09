@@ -1,5 +1,6 @@
 [
   {
+    "comment": "// KC-46A Pegasus (767-300ER base, single GLB node version)",
     "scale": 1,
     "mass": 140000,
     "tensorFactor": 0.01,
@@ -111,9 +112,18 @@
     ],
     "parts": [
       {
+        "name": "root",
+        "type": "root",
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "model": "acftkc461.glb"
+      },
+      {
         "name": "body",
         "type": "airfoil",
-        "model": "acftkc461.glb",
         "position": [
           0,
           0,
@@ -324,13 +334,7 @@
             "ratio": -30
           }
         ],
-        "rotation": [
-          0,
-          -5.558,
-          -24.552
-        ],
-        "node": "leftoutboardaileron",
-        "parent": "body"
+        "node": "leftoutboardaileron"
       },
       {
         "name": "rightoutboardaileron",
@@ -357,13 +361,7 @@
             "ratio": 30
           }
         ],
-        "rotation": [
-          0,
-          5.558,
-          24.552
-        ],
-        "node": "rightoutboardaileron",
-        "parent": "body"
+        "node": "rightoutboardaileron"
       },
       {
         "name": "leftinboardaileron",
@@ -389,13 +387,7 @@
             "ratio": -20
           }
         ],
-        "rotation": [
-          0,
-          -5.558,
-          -24.552
-        ],
-        "node": "leftinboardaileron",
-        "parent": "body"
+        "node": "leftinboardaileron"
       },
       {
         "name": "rightinboardaileron",
@@ -421,13 +413,7 @@
             "ratio": 20
           }
         ],
-        "rotation": [
-          0,
-          5.558,
-          24.552
-        ],
-        "node": "rightinboardaileron",
-        "parent": "body"
+        "node": "rightinboardaileron"
       },
       {
         "name": "leftimaginaryflaps",
@@ -545,8 +531,8 @@
             "type": "translate",
             "axis": [
               0,
-              1,
-              0
+              0,
+              -1
             ],
             "value": "flapsPosition",
             "min": 0,
@@ -557,8 +543,8 @@
             "type": "translate",
             "axis": [
               0,
-              1,
-              0
+              0,
+              -1
             ],
             "value": "flapsValue",
             "ratioRamp": [
@@ -572,8 +558,8 @@
             "type": "translate",
             "axis": [
               0,
-              0,
-              1
+              1,
+              0
             ],
             "value": "flapsPosition",
             "min": 0,
@@ -584,8 +570,8 @@
             "type": "translate",
             "axis": [
               0,
-              0,
-              1
+              1,
+              0
             ],
             "value": "flapsValue",
             "ratioRamp": [
@@ -596,13 +582,7 @@
             ]
           }
         ],
-        "rotation": [
-          0,
-          -6.124,
-          -22.47
-        ],
-        "node": "leftoutboardflap",
-        "parent": "body"
+        "node": "leftoutboardflap"
       },
       {
         "name": "rightoutboardflap",
@@ -636,8 +616,8 @@
             "type": "translate",
             "axis": [
               0,
-              1,
-              0
+              0,
+              -1
             ],
             "value": "flapsPosition",
             "min": 0,
@@ -648,8 +628,8 @@
             "type": "translate",
             "axis": [
               0,
-              1,
-              0
+              0,
+              -1
             ],
             "value": "flapsValue",
             "ratioRamp": [
@@ -663,8 +643,8 @@
             "type": "translate",
             "axis": [
               0,
-              0,
-              1
+              1,
+              0
             ],
             "value": "flapsPosition",
             "min": 0,
@@ -675,8 +655,8 @@
             "type": "translate",
             "axis": [
               0,
-              0,
-              1
+              1,
+              0
             ],
             "value": "flapsValue",
             "ratioRamp": [
@@ -687,13 +667,7 @@
             ]
           }
         ],
-        "rotation": [
-          0,
-          6.124,
-          22.47
-        ],
-        "node": "rightoutboardflap",
-        "parent": "body"
+        "node": "rightoutboardflap"
       },
       {
         "name": "leftinboardflap1",
@@ -728,8 +702,8 @@
             "type": "translate",
             "axis": [
               0,
-              1,
-              0
+              0,
+              -1
             ],
             "value": "flapsPosition",
             "min": 0,
@@ -740,8 +714,8 @@
             "type": "translate",
             "axis": [
               0,
-              1,
-              0
+              0,
+              -1
             ],
             "value": "flapsValue",
             "ratioRamp": [
@@ -756,8 +730,8 @@
             "type": "translate",
             "axis": [
               0,
-              0,
-              1
+              1,
+              0
             ],
             "value": "flapsPosition",
             "min": 0,
@@ -768,8 +742,8 @@
             "type": "translate",
             "axis": [
               0,
-              0,
-              1
+              1,
+              0
             ],
             "value": "flapsValue",
             "ratioRamp": [
@@ -782,18 +756,12 @@
           },
           {
             "type": "rotate",
-            "axis": "Y",
+            "axis": "Z",
             "value": "flapsPosition",
-            "ratio": 0.2
+            "ratio": -0.2
           }
         ],
-        "rotation": [
-          0,
-          -9.375,
-          -2.712
-        ],
-        "node": "leftinboardflap1",
-        "parent": "body"
+        "node": "leftinboardflap1"
       },
       {
         "name": "rightinboardflap1",
@@ -828,8 +796,8 @@
             "type": "translate",
             "axis": [
               0,
-              1,
-              0
+              0,
+              -1
             ],
             "value": "flapsPosition",
             "min": 0,
@@ -840,8 +808,8 @@
             "type": "translate",
             "axis": [
               0,
-              1,
-              0
+              0,
+              -1
             ],
             "value": "flapsValue",
             "ratioRamp": [
@@ -856,8 +824,8 @@
             "type": "translate",
             "axis": [
               0,
-              0,
-              1
+              1,
+              0
             ],
             "value": "flapsPosition",
             "min": 0,
@@ -868,8 +836,8 @@
             "type": "translate",
             "axis": [
               0,
-              0,
-              1
+              1,
+              0
             ],
             "value": "flapsValue",
             "ratioRamp": [
@@ -882,18 +850,12 @@
           },
           {
             "type": "rotate",
-            "axis": "Y",
+            "axis": "Z",
             "value": "flapsPosition",
-            "ratio": -0.2
+            "ratio": 0.2
           }
         ],
-        "rotation": [
-          0,
-          9.375,
-          2.712
-        ],
-        "node": "rightinboardflap1",
-        "parent": "body"
+        "node": "rightinboardflap1"
       },
       {
         "name": "leftinboardflap2",
@@ -928,8 +890,8 @@
             "type": "translate",
             "axis": [
               0,
-              1,
-              0
+              0,
+              -1
             ],
             "value": "flapsPosition",
             "min": 0,
@@ -940,8 +902,8 @@
             "type": "translate",
             "axis": [
               0,
-              1,
-              0
+              0,
+              -1
             ],
             "value": "flapsValue",
             "ratioRamp": [
@@ -956,8 +918,8 @@
             "type": "translate",
             "axis": [
               0,
-              0,
-              1
+              1,
+              0
             ],
             "value": "flapsPosition",
             "min": 0,
@@ -968,8 +930,8 @@
             "type": "translate",
             "axis": [
               0,
-              0,
-              1
+              1,
+              0
             ],
             "value": "flapsValue",
             "ratioRamp": [
@@ -991,13 +953,7 @@
             "ratio": -0.02
           }
         ],
-        "rotation": [
-          0,
-          -9.947,
-          -1.495
-        ],
-        "node": "leftinboardflap2",
-        "parent": "body"
+        "node": "leftinboardflap2"
       },
       {
         "name": "rightinboardflap2",
@@ -1032,8 +988,8 @@
             "type": "translate",
             "axis": [
               0,
-              1,
-              0
+              0,
+              -1
             ],
             "value": "flapsPosition",
             "min": 0,
@@ -1044,8 +1000,8 @@
             "type": "translate",
             "axis": [
               0,
-              1,
-              0
+              0,
+              -1
             ],
             "value": "flapsValue",
             "ratioRamp": [
@@ -1060,8 +1016,8 @@
             "type": "translate",
             "axis": [
               0,
-              0,
-              1
+              1,
+              0
             ],
             "value": "flapsPosition",
             "min": 0,
@@ -1072,8 +1028,8 @@
             "type": "translate",
             "axis": [
               0,
-              0,
-              1
+              1,
+              0
             ],
             "value": "flapsValue",
             "ratioRamp": [
@@ -1095,13 +1051,7 @@
             "ratio": 0.02
           }
         ],
-        "rotation": [
-          0,
-          9.947,
-          1.495
-        ],
-        "node": "rightinboardflap2",
-        "parent": "body"
+        "node": "rightinboardflap2"
       },
       {
         "name": "leftinboardspoiler",
@@ -1129,13 +1079,7 @@
             "ratio": 60
           }
         ],
-        "rotation": [
-          0,
-          -8.433,
-          -3.26
-        ],
-        "node": "leftinboardspoiler",
-        "parent": "body"
+        "node": "leftinboardspoiler"
       },
       {
         "name": "leftoutboardspoiler",
@@ -1163,13 +1107,7 @@
             "ratio": 60
           }
         ],
-        "rotation": [
-          0,
-          -5.865,
-          -22.236
-        ],
-        "node": "leftoutboardspoiler",
-        "parent": "body"
+        "node": "leftoutboardspoiler"
       },
       {
         "name": "rightinboardspoiler",
@@ -1197,13 +1135,7 @@
             "ratio": 60
           }
         ],
-        "rotation": [
-          0,
-          8.433,
-          3.26
-        ],
-        "node": "rightinboardspoiler",
-        "parent": "body"
+        "node": "rightinboardspoiler"
       },
       {
         "name": "rightoutboardspoiler",
@@ -1231,13 +1163,7 @@
             "ratio": 60
           }
         ],
-        "rotation": [
-          0,
-          5.865,
-          22.234
-        ],
-        "node": "rightoutboardspoiler",
-        "parent": "body"
+        "node": "rightoutboardspoiler"
       },
       {
         "name": "leftelevator",
@@ -1264,13 +1190,7 @@
             "ratio": 30
           }
         ],
-        "rotation": [
-          0,
-          -6.832,
-          -19.849
-        ],
-        "node": "leftelevator",
-        "parent": "body"
+        "node": "leftelevator"
       },
       {
         "name": "rightelevator",
@@ -1297,13 +1217,7 @@
             "ratio": 30
           }
         ],
-        "rotation": [
-          0,
-          6.832,
-          19.849
-        ],
-        "node": "rightelevator",
-        "parent": "body"
+        "node": "rightelevator"
       },
       {
         "name": "rudder",
@@ -1325,18 +1239,12 @@
         "animations": [
           {
             "type": "rotate",
-            "axis": "Z",
+            "axis": "Y",
             "value": "yaw",
             "ratio": -30
           }
         ],
-        "rotation": [
-          -29.1,
-          0,
-          0
-        ],
-        "node": "rudder",
-        "parent": "body"
+        "node": "rudder"
       },
       {
         "name": "rightgear",
@@ -1361,9 +1269,9 @@
         "animations": [
           {
             "type": "rotate",
-            "axis": "Y",
+            "axis": "Z",
             "value": "gearPosition",
-            "ratio": -130,
+            "ratio": 130,
             "delay": 0.3
           },
           {
@@ -1376,8 +1284,7 @@
           "stiffness": 40,
           "damping": 2
         },
-        "node": "rightgear",
-        "parent": "body"
+        "node": "rightgear"
       },
       {
         "name": "leftgear",
@@ -1402,9 +1309,9 @@
         "animations": [
           {
             "type": "rotate",
-            "axis": "Y",
+            "axis": "Z",
             "value": "gearPosition",
-            "ratio": 130,
+            "ratio": -130,
             "delay": 0.3
           },
           {
@@ -1417,8 +1324,7 @@
           "stiffness": 40,
           "damping": 2
         },
-        "node": "leftgear",
-        "parent": "body"
+        "node": "leftgear"
       },
       {
         "name": "frontgear",
@@ -1431,7 +1337,7 @@
         "animations": [
           {
             "type": "rotate",
-            "axis": "Z",
+            "axis": "Y",
             "value": "yaw",
             "ratio": 30
           },
@@ -1465,63 +1371,20 @@
           "stiffness": 8,
           "damping": 2
         },
-        "node": "frontgear",
-        "parent": "body"
+        "node": "frontgear"
       },
       {
         "name": "frontgearsmalldoorleft",
-        "parent": "body",
         "type": "frame",
         "position": [
           -0.418033,
           19.23764,
           -0.793251
         ],
-        "rotation": [
-          -11.4,
-          0,
-          0
-        ],
         "animations": [
           {
             "type": "rotate",
-            "axis": "Y",
-            "value": "gearPosition",
-            "ratioRamp": [
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              37.5,
-              66.66666666666667,
-              90
-            ]
-          }
-        ],
-        "node": "frontgearsmalldoorleft"
-      },
-      {
-        "name": "frontgearsmalldoorright",
-        "parent": "body",
-        "type": "frame",
-        "position": [
-          0.418033,
-          19.23764,
-          -0.793251
-        ],
-        "rotation": [
-          -11.4,
-          0,
-          0
-        ],
-        "animations": [
-          {
-            "type": "rotate",
-            "axis": "Y",
+            "axis": "Z",
             "value": "gearPosition",
             "ratioRamp": [
               0,
@@ -1538,62 +1401,50 @@
             ]
           }
         ],
+        "node": "frontgearsmalldoorleft"
+      },
+      {
+        "name": "frontgearsmalldoorright",
+        "type": "frame",
+        "position": [
+          0.418033,
+          19.23764,
+          -0.793251
+        ],
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "Z",
+            "value": "gearPosition",
+            "ratioRamp": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              37.5,
+              66.66666666666667,
+              90
+            ]
+          }
+        ],
         "node": "frontgearsmalldoorright"
       },
       {
         "name": "frontgearbigdoorleft",
-        "parent": "body",
         "type": "frame",
         "position": [
           -0.545096,
           20.14802,
           -0.58945
         ],
-        "rotation": [
-          -15.2,
-          -1.5,
-          5.7
-        ],
         "animations": [
           {
             "type": "rotate",
-            "axis": "Y",
-            "value": "gearPosition",
-            "ratioRamp": [
-              0,
-              -300,
-              -300,
-              -300,
-              -225,
-              -180,
-              -150,
-              -128.57142857142858,
-              -75,
-              -33.333333333333336,
-              0
-            ]
-          }
-        ],
-        "node": "frontgearbigdoorleft"
-      },
-      {
-        "name": "frontgearbigdoorright",
-        "parent": "body",
-        "type": "frame",
-        "position": [
-          0.545096,
-          20.14802,
-          -0.58945
-        ],
-        "rotation": [
-          -15.2,
-          1.5,
-          -5.7
-        ],
-        "animations": [
-          {
-            "type": "rotate",
-            "axis": "Y",
+            "axis": "Z",
             "value": "gearPosition",
             "ratioRamp": [
               0,
@@ -1610,62 +1461,50 @@
             ]
           }
         ],
+        "node": "frontgearbigdoorleft"
+      },
+      {
+        "name": "frontgearbigdoorright",
+        "type": "frame",
+        "position": [
+          0.545096,
+          20.14802,
+          -0.58945
+        ],
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "Z",
+            "value": "gearPosition",
+            "ratioRamp": [
+              0,
+              -300,
+              -300,
+              -300,
+              -225,
+              -180,
+              -150,
+              -128.57142857142858,
+              -75,
+              -33.333333333333336,
+              0
+            ]
+          }
+        ],
         "node": "frontgearbigdoorright"
       },
       {
         "name": "leftgeardoor",
-        "parent": "body",
         "type": "frame",
         "position": [
           -0.679705,
           -5.332462,
           -1.227438
         ],
-        "rotation": [
-          1.3,
-          0,
-          0
-        ],
         "animations": [
           {
             "type": "rotate",
-            "axis": "Y",
-            "value": "gearPosition",
-            "ratioRamp": [
-              0,
-              283.3333333333333,
-              283.3333333333333,
-              300,
-              225,
-              180,
-              150,
-              128.57142857142858,
-              70.83333333333333,
-              31.48148148148148,
-              0
-            ]
-          }
-        ],
-        "node": "leftgeardoor"
-      },
-      {
-        "name": "rightgeardoor",
-        "parent": "body",
-        "type": "frame",
-        "position": [
-          0.679705,
-          -5.332462,
-          -1.227438
-        ],
-        "rotation": [
-          1.3,
-          0,
-          0
-        ],
-        "animations": [
-          {
-            "type": "rotate",
-            "axis": "Y",
+            "axis": "Z",
             "value": "gearPosition",
             "ratioRamp": [
               0,
@@ -1678,6 +1517,36 @@
               -128.57142857142858,
               -70.83333333333333,
               -31.48148148148148,
+              0
+            ]
+          }
+        ],
+        "node": "leftgeardoor"
+      },
+      {
+        "name": "rightgeardoor",
+        "type": "frame",
+        "position": [
+          0.679705,
+          -5.332462,
+          -1.227438
+        ],
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "Z",
+            "value": "gearPosition",
+            "ratioRamp": [
+              0,
+              283.3333333333333,
+              283.3333333333333,
+              300,
+              225,
+              180,
+              150,
+              128.57142857142858,
+              70.83333333333333,
+              31.48148148148148,
               0
             ]
           }
@@ -1758,8 +1627,8 @@
             "type": "translate",
             "axis": [
               0,
-              1,
-              0
+              0,
+              -1
             ],
             "value": "thrust",
             "min": -30000,
@@ -1767,13 +1636,7 @@
             "ratio": 1.5e-05
           }
         ],
-        "rotation": [
-          0,
-          0,
-          0
-        ],
-        "node": "thrustreversers",
-        "parent": "body"
+        "node": "thrustreversers"
       }
     ],
     "contactProperties": {
