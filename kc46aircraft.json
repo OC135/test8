@@ -21,6 +21,7 @@
     "maxRPM": 10000,
     "driveRatio": 0.25,
     "engineInertia": 1,
+    "optionalAnimatedPartTravelTime": 3,
     "startupTime": 17,
     "startAltitude": 2,
     "startTilt": 0,
@@ -119,7 +120,7 @@
           0,
           0
         ],
-        "model": "acftkc462.glb"
+        "model": "acftkc463.glb"
       },
       {
         "name": "body",
@@ -1637,6 +1638,36 @@
           }
         ],
         "node": "thrustreversers"
+      },
+      {
+        "name": "boom",
+        "type": "none",
+        "node": "boom",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "Z",
+            "value": "optionalAnimatedPartPosition",
+            "ratio": -40
+          }
+        ]
+      },
+      {
+        "name": "innerBoom",
+        "type": "none",
+        "node": "innerBoom",
+        "animations": [
+          {
+            "type": "translate",
+            "axis": [
+              -0.979,
+              0.202,
+              0
+            ],
+            "value": "optionalAnimatedPartPosition",
+            "ratio": 2.5
+          }
+        ]
       }
     ],
     "contactProperties": {
@@ -1849,7 +1880,8 @@
           180,
           -20,
           0
-        ]
+        ],
+        "rotatable": true
       }
     },
     "shadowURL": "https://dl.dropboxusercontent.com/u/267890860/Aircraft/77W/shadow.png",
