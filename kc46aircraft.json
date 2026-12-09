@@ -120,7 +120,7 @@
           0,
           0
         ],
-        "model": "acftkc464.glb"
+        "model": "acftkc465.glb"
       },
       {
         "name": "body",
@@ -1642,7 +1642,7 @@
       {
         "name": "boom",
         "type": "none",
-        "node": "boom",
+        "node": "kc46boom",
         "animations": [
           {
             "type": "rotate",
@@ -1655,7 +1655,7 @@
       {
         "name": "innerBoom",
         "type": "none",
-        "node": "innerBoom",
+        "node": "kc46nozzle",
         "animations": [
           {
             "type": "translate",
