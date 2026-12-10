@@ -9,7 +9,7 @@
       -1.2,
       0
     ],
-    "gearTravelTime": 8,
+    "gearTravelTime": 10,
     "flapsTravelTime": 4,
     "flapsSteps": 4,
     "airbrakesTravelTime": 0.5,
@@ -75,7 +75,7 @@
           0,
           0
         ],
-        "model": "https://raw.githubusercontent.com/OC135/test8/refs/heads/main/acftc15.glb"
+        "model": "https://raw.githubusercontent.com/OC135/test8/refs/heads/main/acftc16.glb"
       },
       {
         "name": "body",
@@ -227,7 +227,7 @@
           -4.5,
           0.85
         ],
-        "area": 3,
+        "area": 4.5,
         "forceDirection": "Z",
         "points": {
           "forceSourcePoint": [
@@ -309,7 +309,7 @@
         ],
         "liftFactor": 60,
         "dragFactor": 0,
-        "area": 5,
+        "area": 6.5,
         "forceDirection": "Z",
         "points": {
           "forceSourcePoint": [
@@ -351,7 +351,7 @@
           -4.5,
           0.85
         ],
-        "area": 3,
+        "area": 4.5,
         "forceDirection": "Z",
         "points": {
           "forceSourcePoint": [
@@ -433,7 +433,7 @@
         ],
         "liftFactor": 60,
         "dragFactor": 0,
-        "area": 5,
+        "area": 6.5,
         "forceDirection": "Z",
         "points": {
           "forceSourcePoint": [
@@ -482,7 +482,7 @@
         "type": "airfoil",
         "liftFactor": 59,
         "dragFactor": 0,
-        "area": 5,
+        "area": 6.5,
         "forceDirection": "X",
         "points": {
           "forceSourcePoint": [
@@ -536,8 +536,8 @@
       {
         "name": "engine1",
         "type": "engine",
-        "thrust": 77000,
-        "reverseThrust": 36000,
+        "thrust": 88000,
+        "reverseThrust": 40000,
         "forceDirection": "Y",
         "contrail": true,
         "points": {
@@ -556,8 +556,8 @@
       {
         "name": "engine2",
         "type": "engine",
-        "thrust": 77000,
-        "reverseThrust": 36000,
+        "thrust": 88000,
+        "reverseThrust": 40000,
         "forceDirection": "Y",
         "contrail": true,
         "points": {
@@ -1444,58 +1444,589 @@
       {
         "name": "mainGearL",
         "node": "mainGearL",
-        "position": [
-          -2.345,
-          -1.905,
-          -2.35
-        ],
-        "animations": [
-          {
-            "type": "translate",
-            "axis": [
-              0,
-              1,
-              0
-            ],
-            "value": "gearPosition",
-            "ratio": 0.8
-          }
-        ]
-      },
-      {
-        "name": "mainSuspL",
-        "type": "wheel",
-        "node": "mainSuspL",
-        "parent": "mainGearL",
-        "collisionPoints": [
-          [
-            0,
-            0.425,
-            -0.32
-          ],
-          [
-            0,
-            -0.425,
-            -0.32
-          ]
-        ],
-        "suspension": {
-          "motion": "translate",
-          "axis": "Z",
-          "ratio": 1,
-          "stiffness": 30,
-          "damping": 6
-        }
-      },
-      {
-        "name": "tyreL1",
-        "node": "tyreL1",
-        "parent": "mainSuspL",
         "animations": [
           {
             "type": "rotate",
             "axis": "Z",
-            "value": "mainSuspLRotation",
+            "value": "gearPosition",
+            "valueRamp": [
+              -0.0,
+              -4.5,
+              -9.0,
+              -13.5,
+              -18.0,
+              -22.5,
+              -27.0,
+              -31.5,
+              -36.0,
+              -40.5,
+              -45.0,
+              -49.5,
+              -54.0,
+              -58.5,
+              -63.0,
+              -67.5,
+              -72.0,
+              -76.5,
+              -81.0,
+              -85.5,
+              -90.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "mainBogieL",
+        "node": "mainBogieL",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "Z",
+            "value": "gearPosition",
+            "valueRamp": [
+              0.0,
+              4.5,
+              9.0,
+              13.5,
+              18.0,
+              22.5,
+              27.0,
+              31.5,
+              36.0,
+              40.5,
+              45.0,
+              49.5,
+              54.0,
+              58.5,
+              63.0,
+              67.5,
+              72.0,
+              76.5,
+              81.0,
+              85.5,
+              90.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "mainDoorL",
+        "node": "mainDoorL",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "X",
+            "value": "gearPosition",
+            "valueRamp": [
+              160.0,
+              152.0,
+              144.0,
+              136.0,
+              128.0,
+              120.0,
+              112.0,
+              104.0,
+              96.0,
+              88.0,
+              80.0,
+              72.0,
+              64.0,
+              56.0,
+              48.0,
+              40.0,
+              32.0,
+              24.0,
+              16.0,
+              8.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "panelRRL",
+        "node": "panelRRL",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "Z",
+            "value": "gearPosition",
+            "valueRamp": [
+              90.0,
+              85.5,
+              81.0,
+              76.5,
+              72.0,
+              67.5,
+              63.0,
+              58.5,
+              54.0,
+              49.5,
+              45.0,
+              40.5,
+              36.0,
+              31.5,
+              27.0,
+              22.5,
+              18.0,
+              13.5,
+              9.0,
+              4.5,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "panelFRL",
+        "node": "panelFRL",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "Z",
+            "value": "gearPosition",
+            "valueRamp": [
+              -90.0,
+              -85.5,
+              -81.0,
+              -76.5,
+              -72.0,
+              -67.5,
+              -63.0,
+              -58.5,
+              -54.0,
+              -49.5,
+              -45.0,
+              -40.5,
+              -36.0,
+              -31.5,
+              -27.0,
+              -22.5,
+              -18.0,
+              -13.5,
+              -9.0,
+              -4.5,
+              -0.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "noseArmL",
+        "node": "noseArmL",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "X",
+            "value": "gearPosition",
+            "valueRamp": [
+              -30.0,
+              -30.0,
+              -30.0,
+              -30.0,
+              -30.0,
+              -30.0,
+              -30.0,
+              -30.0,
+              -30.0,
+              -30.0,
+              -30.0,
+              -30.0,
+              -30.0,
+              -26.25,
+              -22.5,
+              -18.75,
+              -15.0,
+              -11.25,
+              -7.5,
+              -3.75,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "mainGearR",
+        "node": "mainGearR",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "Z",
+            "value": "gearPosition",
+            "valueRamp": [
+              -0.0,
+              -4.5,
+              -9.0,
+              -13.5,
+              -18.0,
+              -22.5,
+              -27.0,
+              -31.5,
+              -36.0,
+              -40.5,
+              -45.0,
+              -49.5,
+              -54.0,
+              -58.5,
+              -63.0,
+              -67.5,
+              -72.0,
+              -76.5,
+              -81.0,
+              -85.5,
+              -90.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "mainBogieR",
+        "node": "mainBogieR",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "Z",
+            "value": "gearPosition",
+            "valueRamp": [
+              0.0,
+              4.5,
+              9.0,
+              13.5,
+              18.0,
+              22.5,
+              27.0,
+              31.5,
+              36.0,
+              40.5,
+              45.0,
+              49.5,
+              54.0,
+              58.5,
+              63.0,
+              67.5,
+              72.0,
+              76.5,
+              81.0,
+              85.5,
+              90.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "mainDoorR",
+        "node": "mainDoorR",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "X",
+            "value": "gearPosition",
+            "valueRamp": [
+              -160.0,
+              -152.0,
+              -144.0,
+              -136.0,
+              -128.0,
+              -120.0,
+              -112.0,
+              -104.0,
+              -96.0,
+              -88.0,
+              -80.0,
+              -72.0,
+              -64.0,
+              -56.0,
+              -48.0,
+              -40.0,
+              -32.0,
+              -24.0,
+              -16.0,
+              -8.0,
+              -0.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "panelRRR",
+        "node": "panelRRR",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "Z",
+            "value": "gearPosition",
+            "valueRamp": [
+              90.0,
+              85.5,
+              81.0,
+              76.5,
+              72.0,
+              67.5,
+              63.0,
+              58.5,
+              54.0,
+              49.5,
+              45.0,
+              40.5,
+              36.0,
+              31.5,
+              27.0,
+              22.5,
+              18.0,
+              13.5,
+              9.0,
+              4.5,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "panelFRR",
+        "node": "panelFRR",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "Z",
+            "value": "gearPosition",
+            "valueRamp": [
+              -90.0,
+              -85.5,
+              -81.0,
+              -76.5,
+              -72.0,
+              -67.5,
+              -63.0,
+              -58.5,
+              -54.0,
+              -49.5,
+              -45.0,
+              -40.5,
+              -36.0,
+              -31.5,
+              -27.0,
+              -22.5,
+              -18.0,
+              -13.5,
+              -9.0,
+              -4.5,
+              -0.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "noseArmR",
+        "node": "noseArmR",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "X",
+            "value": "gearPosition",
+            "valueRamp": [
+              30.0,
+              30.0,
+              30.0,
+              30.0,
+              30.0,
+              30.0,
+              30.0,
+              30.0,
+              30.0,
+              30.0,
+              30.0,
+              30.0,
+              30.0,
+              26.25,
+              22.5,
+              18.75,
+              15.0,
+              11.25,
+              7.5,
+              3.75,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "noseLeg",
+        "node": "noseLeg",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "Z",
+            "value": "gearPosition",
+            "valueRamp": [
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -0.0,
+              -6.79,
+              -13.57,
+              -20.36,
+              -27.14,
+              -33.93,
+              -40.71,
+              -47.5,
+              -54.29,
+              -61.07,
+              -67.86,
+              -74.64,
+              -81.43,
+              -88.21,
+              -95.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "noseHatch1",
+        "node": "noseHatch1",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "X",
+            "value": "gearPosition",
+            "valueRamp": [
+              75.0,
+              75.0,
+              75.0,
+              75.0,
+              75.0,
+              75.0,
+              75.0,
+              75.0,
+              75.0,
+              75.0,
+              75.0,
+              75.0,
+              75.0,
+              75.0,
+              75.0,
+              62.5,
+              50.0,
+              37.5,
+              25.0,
+              12.5,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "noseHatch2",
+        "node": "noseHatch2",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "X",
+            "value": "gearPosition",
+            "valueRamp": [
+              -75.0,
+              -75.0,
+              -75.0,
+              -75.0,
+              -75.0,
+              -75.0,
+              -75.0,
+              -75.0,
+              -75.0,
+              -75.0,
+              -75.0,
+              -75.0,
+              -75.0,
+              -75.0,
+              -75.0,
+              -62.5,
+              -50.0,
+              -37.5,
+              -25.0,
+              -12.5,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "noseDoorArm",
+        "node": "noseDoorArm",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "Z",
+            "value": "gearPosition",
+            "valueRamp": [
+              115.0,
+              115.0,
+              115.0,
+              115.0,
+              115.0,
+              115.0,
+              115.0,
+              115.0,
+              115.0,
+              115.0,
+              115.0,
+              115.0,
+              115.0,
+              115.0,
+              115.0,
+              95.83,
+              76.67,
+              57.5,
+              38.33,
+              19.17,
+              -0.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "noseHatch0",
+        "node": "noseHatch0",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "Z",
+            "value": "gearPosition",
+            "valueRamp": [
+              -110.0,
+              -110.0,
+              -110.0,
+              -110.0,
+              -110.0,
+              -110.0,
+              -110.0,
+              -110.0,
+              -110.0,
+              -110.0,
+              -110.0,
+              -110.0,
+              -110.0,
+              -110.0,
+              -110.0,
+              -91.67,
+              -73.33,
+              -55.0,
+              -36.67,
+              -18.33,
+              -0.0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "tyreL1",
+        "node": "tyreL1",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "Z",
+            "value": "mainWheelLRotation",
             "ratio": 2
           }
         ]
@@ -1503,42 +2034,23 @@
       {
         "name": "tyreL2",
         "node": "tyreL2",
-        "parent": "mainSuspL",
         "animations": [
           {
             "type": "rotate",
             "axis": "Z",
-            "value": "mainSuspLRotation",
+            "value": "mainWheelLRotation",
             "ratio": 2
           }
         ]
       },
       {
-        "name": "mainGearR",
-        "node": "mainGearR",
+        "name": "mainWheelL",
+        "type": "wheel",
         "position": [
-          2.345,
+          -2.345,
           -1.905,
           -2.35
         ],
-        "animations": [
-          {
-            "type": "translate",
-            "axis": [
-              0,
-              1,
-              0
-            ],
-            "value": "gearPosition",
-            "ratio": 0.8
-          }
-        ]
-      },
-      {
-        "name": "mainSuspR",
-        "type": "wheel",
-        "node": "mainSuspR",
-        "parent": "mainGearR",
         "collisionPoints": [
           [
             0,
@@ -1557,17 +2069,28 @@
           "ratio": 1,
           "stiffness": 30,
           "damping": 6
-        }
+        },
+        "animations": [
+          {
+            "type": "translate",
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "value": "gearPosition",
+            "ratio": 1.0
+          }
+        ]
       },
       {
         "name": "tyreR1",
         "node": "tyreR1",
-        "parent": "mainSuspR",
         "animations": [
           {
             "type": "rotate",
             "axis": "Z",
-            "value": "mainSuspRRotation",
+            "value": "mainWheelRRotation",
             "ratio": 2
           }
         ]
@@ -1575,44 +2098,76 @@
       {
         "name": "tyreR2",
         "node": "tyreR2",
-        "parent": "mainSuspR",
         "animations": [
           {
             "type": "rotate",
             "axis": "Z",
-            "value": "mainSuspRRotation",
+            "value": "mainWheelRRotation",
             "ratio": 2
           }
         ]
       },
       {
-        "name": "noseLeg",
-        "node": "noseLeg",
+        "name": "mainWheelR",
+        "type": "wheel",
         "position": [
-          0,
-          7.0,
-          -0.85
+          2.345,
+          -1.905,
+          -2.35
         ],
+        "collisionPoints": [
+          [
+            0,
+            0.425,
+            -0.32
+          ],
+          [
+            0,
+            -0.425,
+            -0.32
+          ]
+        ],
+        "suspension": {
+          "motion": "translate",
+          "axis": "Z",
+          "ratio": 1,
+          "stiffness": 30,
+          "damping": 6
+        },
         "animations": [
           {
-            "type": "rotate",
-            "axis": "Z",
+            "type": "translate",
+            "axis": [
+              0,
+              0,
+              1
+            ],
             "value": "gearPosition",
-            "ratio": -90,
-            "delay": -0.3
+            "ratio": 1.0
           }
         ]
       },
       {
         "name": "noseSusp",
         "node": "noseSusp",
-        "parent": "noseLeg",
         "animations": [
           {
             "type": "rotate",
             "axis": "Y",
             "value": "yaw",
             "ratio": 35
+          }
+        ]
+      },
+      {
+        "name": "noseTyre",
+        "node": "noseTyre",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "Z",
+            "value": "noseWheelRotation",
+            "ratio": 2
           }
         ]
       },
@@ -1646,23 +2201,14 @@
             "ratio": 35
           },
           {
-            "type": "rotate",
-            "axis": "X",
+            "type": "translate",
+            "axis": [
+              0,
+              0,
+              1
+            ],
             "value": "gearPosition",
-            "ratio": -90
-          }
-        ]
-      },
-      {
-        "name": "noseTyre",
-        "node": "noseTyre",
-        "parent": "noseSusp",
-        "animations": [
-          {
-            "type": "rotate",
-            "axis": "Z",
-            "value": "noseWheelRotation",
-            "ratio": 2
+            "ratio": 1.2
           }
         ]
       },
