@@ -6,7 +6,7 @@
     "tensorFactor": 0.0099,
     "com": [
       0,
-      -1.2,
+      -0.7,
       0
     ],
     "gearTravelTime": 10,
@@ -2155,7 +2155,7 @@
             "type": "rotate",
             "axis": "Y",
             "value": "yaw",
-            "ratio": 60
+            "ratio": 75
           }
         ]
       },
@@ -2190,7 +2190,7 @@
           "motion": "translate",
           "axis": "Z",
           "ratio": 1,
-          "stiffness": 10,
+          "stiffness": 14,
           "damping": 3
         },
         "animations": [
@@ -2198,7 +2198,7 @@
             "type": "rotate",
             "axis": "Z",
             "value": "yaw",
-            "ratio": 60
+            "ratio": 75
           },
           {
             "type": "translate",
@@ -2422,7 +2422,7 @@
     ],
     "contactProperties": {
       "wheel": {
-        "frictionCoef": 4.5,
+        "frictionCoef": 4.0,
         "dynamicFriction": 0.01,
         "rollingFriction": 2e-05,
         "lockSpeed": 0.008,
