@@ -2155,7 +2155,7 @@
             "type": "rotate",
             "axis": "Y",
             "value": "yaw",
-            "ratio": 85
+            "ratio": 35
           }
         ]
       },
@@ -2190,15 +2190,15 @@
           "motion": "translate",
           "axis": "Z",
           "ratio": 1,
-          "stiffness": 10,
-          "damping": 3
+          "stiffness": 15,
+          "damping": 2
         },
         "animations": [
           {
             "type": "rotate",
             "axis": "Z",
             "value": "yaw",
-            "ratio": 85
+            "ratio": 35
           },
           {
             "type": "translate",
@@ -2209,6 +2209,40 @@
             ],
             "value": "gearPosition",
             "ratio": 1.2
+          }
+        ]
+      },
+      {
+        "name": "frontGearFake",
+        "type": "wheel",
+        "position": [
+          0,
+          7.0,
+          -2.35
+        ],
+        "collisionPoints": [
+          [
+            0,
+            0,
+            -0.32
+          ]
+        ],
+        "animations": [
+          {
+            "type": "translate",
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "value": "gearPosition",
+            "ratio": 1.2
+          },
+          {
+            "type": "rotate",
+            "axis": "Z",
+            "value": "yaw",
+            "ratio": 30
           }
         ]
       },
@@ -2422,11 +2456,11 @@
     ],
     "contactProperties": {
       "wheel": {
-        "frictionCoef": 3.5,
+        "frictionCoef": 5.7,
         "dynamicFriction": 0.01,
         "rollingFriction": 2e-05,
         "lockSpeed": 0.008,
-        "damping": 2
+        "damping": 1
       },
       "frame": {
         "frictionCoef": 2,
