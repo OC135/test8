@@ -1605,13 +1605,24 @@
       },
       {
         "name": "noseSusp",
-        "type": "wheel",
         "node": "noseSusp",
         "parent": "noseLeg",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "Y",
+            "value": "yaw",
+            "ratio": 35
+          }
+        ]
+      },
+      {
+        "name": "noseWheel",
+        "type": "wheel",
         "position": [
           0,
-          0.0,
-          -1.5
+          7.0,
+          -2.35
         ],
         "collisionPoints": [
           [
@@ -1630,9 +1641,15 @@
         "animations": [
           {
             "type": "rotate",
-            "axis": "Y",
+            "axis": "Z",
             "value": "yaw",
             "ratio": 35
+          },
+          {
+            "type": "rotate",
+            "axis": "X",
+            "value": "gearPosition",
+            "ratio": -90
           }
         ]
       },
@@ -1644,7 +1661,7 @@
           {
             "type": "rotate",
             "axis": "Z",
-            "value": "noseSuspRotation",
+            "value": "noseWheelRotation",
             "ratio": 2
           }
         ]
