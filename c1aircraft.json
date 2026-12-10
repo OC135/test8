@@ -250,7 +250,7 @@
         "type": "airfoil",
         "position": [
           -6,
-          -3,
+          -1.0,
           1.6
         ],
         "liftFactor": 80,
@@ -309,7 +309,7 @@
         ],
         "liftFactor": 65,
         "dragFactor": 0,
-        "area": 8,
+        "area": 9,
         "forceDirection": "Z",
         "points": {
           "forceSourcePoint": [
@@ -374,7 +374,7 @@
         "type": "airfoil",
         "position": [
           6,
-          -3,
+          -1.0,
           1.6
         ],
         "liftFactor": 80,
@@ -433,7 +433,7 @@
         ],
         "liftFactor": 65,
         "dragFactor": 0,
-        "area": 8,
+        "area": 9,
         "forceDirection": "Z",
         "points": {
           "forceSourcePoint": [
