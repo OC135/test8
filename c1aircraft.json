@@ -2155,7 +2155,7 @@
             "type": "rotate",
             "axis": "Y",
             "value": "yaw",
-            "ratio": 35
+            "ratio": 70
           }
         ]
       },
@@ -2198,7 +2198,7 @@
             "type": "rotate",
             "axis": "Z",
             "value": "yaw",
-            "ratio": 35
+            "ratio": 70
           },
           {
             "type": "translate",
@@ -2242,7 +2242,7 @@
             "type": "rotate",
             "axis": "Z",
             "value": "yaw",
-            "ratio": 30
+            "ratio": 60
           }
         ]
       },
