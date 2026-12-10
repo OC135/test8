@@ -307,9 +307,9 @@
           -17.3,
           6.65
         ],
-        "liftFactor": 60,
+        "liftFactor": 75,
         "dragFactor": 0,
-        "area": 6.5,
+        "area": 10,
         "forceDirection": "Z",
         "points": {
           "forceSourcePoint": [
@@ -431,9 +431,9 @@
           -17.3,
           6.65
         ],
-        "liftFactor": 60,
+        "liftFactor": 75,
         "dragFactor": 0,
-        "area": 6.5,
+        "area": 10,
         "forceDirection": "Z",
         "points": {
           "forceSourcePoint": [
