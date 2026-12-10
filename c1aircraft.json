@@ -2155,7 +2155,7 @@
             "type": "rotate",
             "axis": "Y",
             "value": "yaw",
-            "ratio": 35
+            "ratio": 60
           }
         ]
       },
@@ -2198,7 +2198,7 @@
             "type": "rotate",
             "axis": "Z",
             "value": "yaw",
-            "ratio": 35
+            "ratio": 60
           },
           {
             "type": "translate",
@@ -2422,7 +2422,7 @@
     ],
     "contactProperties": {
       "wheel": {
-        "frictionCoef": 5.7,
+        "frictionCoef": 4.5,
         "dynamicFriction": 0.01,
         "rollingFriction": 2e-05,
         "lockSpeed": 0.008,
