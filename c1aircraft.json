@@ -1,7 +1,7 @@
 [
   {
     "comment": "// Kawasaki C-1. model: nose +X, up +Y, right +Z (glTF). physics parts in GeoFS frame.",
-    "mass": 38000,
+    "mass": 31000,
     "dragFactor": 3.4,
     "tensorFactor": 0.0099,
     "com": [
@@ -307,9 +307,9 @@
           -17.3,
           6.65
         ],
-        "liftFactor": 75,
+        "liftFactor": 65,
         "dragFactor": 0,
-        "area": 10,
+        "area": 8,
         "forceDirection": "Z",
         "points": {
           "forceSourcePoint": [
@@ -431,9 +431,9 @@
           -17.3,
           6.65
         ],
-        "liftFactor": 75,
+        "liftFactor": 65,
         "dragFactor": 0,
-        "area": 10,
+        "area": 8,
         "forceDirection": "Z",
         "points": {
           "forceSourcePoint": [
@@ -536,8 +536,8 @@
       {
         "name": "engine1",
         "type": "engine",
-        "thrust": 88000,
-        "reverseThrust": 40000,
+        "thrust": 75000,
+        "reverseThrust": 32000,
         "forceDirection": "Y",
         "contrail": true,
         "points": {
@@ -556,8 +556,8 @@
       {
         "name": "engine2",
         "type": "engine",
-        "thrust": 88000,
-        "reverseThrust": 40000,
+        "thrust": 75000,
+        "reverseThrust": 32000,
         "forceDirection": "Y",
         "contrail": true,
         "points": {
@@ -2054,12 +2054,7 @@
         "collisionPoints": [
           [
             0,
-            0.425,
-            -0.32
-          ],
-          [
             0,
-            -0.425,
             -0.32
           ]
         ],
@@ -2067,7 +2062,7 @@
           "motion": "translate",
           "axis": "Z",
           "ratio": 1,
-          "stiffness": 30,
+          "stiffness": 45,
           "damping": 6
         },
         "animations": [
@@ -2118,12 +2113,7 @@
         "collisionPoints": [
           [
             0,
-            0.425,
-            -0.32
-          ],
-          [
             0,
-            -0.425,
             -0.32
           ]
         ],
@@ -2131,7 +2121,7 @@
           "motion": "translate",
           "axis": "Z",
           "ratio": 1,
-          "stiffness": 30,
+          "stiffness": 45,
           "damping": 6
         },
         "animations": [
