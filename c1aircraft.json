@@ -536,8 +536,8 @@
       {
         "name": "engine1",
         "type": "engine",
-        "thrust": 75000,
-        "reverseThrust": 32000,
+        "thrust": 85440,
+        "reverseThrust": 52320,
         "forceDirection": "Y",
         "contrail": true,
         "points": {
@@ -556,8 +556,8 @@
       {
         "name": "engine2",
         "type": "engine",
-        "thrust": 75000,
-        "reverseThrust": 32000,
+        "thrust": 85440,
+        "reverseThrust": 52320,
         "forceDirection": "Y",
         "contrail": true,
         "points": {
