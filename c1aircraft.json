@@ -974,8 +974,8 @@
             "axis": "Y",
             "value": "thrust",
             "min": 0.001,
-            "max": 56.04,
-            "ratio": -0.5604
+            "max": 85,
+            "ratio": -0.85
           }
         ]
       },
@@ -1005,9 +1005,9 @@
             "type": "rotate",
             "axis": "Y",
             "value": "thrust",
-            "min": -56.04,
+            "min": -85,
             "max": -0.001,
-            "ratio": 0.5604
+            "ratio": 0.85
           }
         ]
       },
@@ -1038,8 +1038,8 @@
             "axis": "Y",
             "value": "thrust",
             "min": 0.001,
-            "max": 56.04,
-            "ratio": -0.5604
+            "max": 85,
+            "ratio": -0.85
           }
         ]
       },
@@ -1069,9 +1069,9 @@
             "type": "rotate",
             "axis": "Y",
             "value": "thrust",
-            "min": -56.04,
+            "min": -85,
             "max": -0.001,
-            "ratio": 0.5604
+            "ratio": 0.85
           }
         ]
       },
