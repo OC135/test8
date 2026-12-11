@@ -972,10 +972,8 @@
           {
             "type": "rotate",
             "axis": "Y",
-            "value": "thrust",
-            "min": 0.001,
-            "max": 85,
-            "ratio": -0.85
+            "function": "{var v=geofs.animation.values;var tgt=(v.thrust<-100)?1:0;var now=Date.now();var last=geofs._c1RevT||now;geofs._c1RevT=now;var dt=Math.min(0.2,Math.max(0,(now-last)/1000));var s=geofs._c1Rev||0;var step=dt/1.5;s=(tgt>s)?Math.min(tgt,s+step):Math.max(tgt,s-step);geofs._c1Rev=s;return s;}",
+            "ratio": 85
           }
         ]
       },
@@ -990,10 +988,8 @@
               0,
               0
             ],
-            "value": "thrust",
-            "min": 0.0001,
-            "max": 0.5,
-            "ratio": -0.005
+            "function": "{var v=geofs.animation.values;var tgt=(v.thrust<-100)?1:0;var now=Date.now();var last=geofs._c1RevT||now;geofs._c1RevT=now;var dt=Math.min(0.2,Math.max(0,(now-last)/1000));var s=geofs._c1Rev||0;var step=dt/1.5;s=(tgt>s)?Math.min(tgt,s+step):Math.max(tgt,s-step);geofs._c1Rev=s;return s;}",
+            "ratio": 0.5
           }
         ]
       },
@@ -1004,10 +1000,8 @@
           {
             "type": "rotate",
             "axis": "Y",
-            "value": "thrust",
-            "min": -85,
-            "max": -0.001,
-            "ratio": 0.85
+            "function": "{var v=geofs.animation.values;var tgt=(v.thrust<-100)?1:0;var now=Date.now();var last=geofs._c1RevT||now;geofs._c1RevT=now;var dt=Math.min(0.2,Math.max(0,(now-last)/1000));var s=geofs._c1Rev||0;var step=dt/1.5;s=(tgt>s)?Math.min(tgt,s+step):Math.max(tgt,s-step);geofs._c1Rev=s;return s;}",
+            "ratio": -85
           }
         ]
       },
@@ -1022,10 +1016,8 @@
               0,
               0
             ],
-            "value": "thrust",
-            "min": 0.0001,
-            "max": 0.5,
-            "ratio": -0.005
+            "function": "{var v=geofs.animation.values;var tgt=(v.thrust<-100)?1:0;var now=Date.now();var last=geofs._c1RevT||now;geofs._c1RevT=now;var dt=Math.min(0.2,Math.max(0,(now-last)/1000));var s=geofs._c1Rev||0;var step=dt/1.5;s=(tgt>s)?Math.min(tgt,s+step):Math.max(tgt,s-step);geofs._c1Rev=s;return s;}",
+            "ratio": 0.5
           }
         ]
       },
@@ -1036,10 +1028,8 @@
           {
             "type": "rotate",
             "axis": "Y",
-            "value": "thrust",
-            "min": 0.001,
-            "max": 85,
-            "ratio": -0.85
+            "function": "{var v=geofs.animation.values;var tgt=(v.thrust<-100)?1:0;var now=Date.now();var last=geofs._c1RevT||now;geofs._c1RevT=now;var dt=Math.min(0.2,Math.max(0,(now-last)/1000));var s=geofs._c1Rev||0;var step=dt/1.5;s=(tgt>s)?Math.min(tgt,s+step):Math.max(tgt,s-step);geofs._c1Rev=s;return s;}",
+            "ratio": 85
           }
         ]
       },
@@ -1054,10 +1044,8 @@
               0,
               0
             ],
-            "value": "thrust",
-            "min": 0.0001,
-            "max": 0.5,
-            "ratio": -0.005
+            "function": "{var v=geofs.animation.values;var tgt=(v.thrust<-100)?1:0;var now=Date.now();var last=geofs._c1RevT||now;geofs._c1RevT=now;var dt=Math.min(0.2,Math.max(0,(now-last)/1000));var s=geofs._c1Rev||0;var step=dt/1.5;s=(tgt>s)?Math.min(tgt,s+step):Math.max(tgt,s-step);geofs._c1Rev=s;return s;}",
+            "ratio": 0.5
           }
         ]
       },
@@ -1068,10 +1056,8 @@
           {
             "type": "rotate",
             "axis": "Y",
-            "value": "thrust",
-            "min": -85,
-            "max": -0.001,
-            "ratio": 0.85
+            "function": "{var v=geofs.animation.values;var tgt=(v.thrust<-100)?1:0;var now=Date.now();var last=geofs._c1RevT||now;geofs._c1RevT=now;var dt=Math.min(0.2,Math.max(0,(now-last)/1000));var s=geofs._c1Rev||0;var step=dt/1.5;s=(tgt>s)?Math.min(tgt,s+step):Math.max(tgt,s-step);geofs._c1Rev=s;return s;}",
+            "ratio": -85
           }
         ]
       },
@@ -1086,10 +1072,8 @@
               0,
               0
             ],
-            "value": "thrust",
-            "min": 0.0001,
-            "max": 0.5,
-            "ratio": -0.005
+            "function": "{var v=geofs.animation.values;var tgt=(v.thrust<-100)?1:0;var now=Date.now();var last=geofs._c1RevT||now;geofs._c1RevT=now;var dt=Math.min(0.2,Math.max(0,(now-last)/1000));var s=geofs._c1Rev||0;var step=dt/1.5;s=(tgt>s)?Math.min(tgt,s+step):Math.max(tgt,s-step);geofs._c1Rev=s;return s;}",
+            "ratio": 0.5
           }
         ]
       },
