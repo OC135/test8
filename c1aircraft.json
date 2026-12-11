@@ -75,7 +75,7 @@
           0,
           0
         ],
-        "model": "https://raw.githubusercontent.com/OC135/test8/refs/heads/main/acftc16.glb"
+        "model": "https://raw.githubusercontent.com/OC135/test8/refs/heads/main/acftc17.glb"
       },
       {
         "name": "body",
@@ -970,16 +970,30 @@
         "node": "reverserL1",
         "animations": [
           {
+            "type": "rotate",
+            "axis": "Y",
+            "value": "throttle",
+            "max": 0,
+            "ratio": -700,
+            "fmax": 70
+          }
+        ]
+      },
+      {
+        "name": "reverserL1T",
+        "node": "reverserL1T",
+        "animations": [
+          {
             "type": "translate",
             "axis": [
-              1,
+              -1,
               0,
               0
             ],
-            "value": "thrust",
-            "ratio": 1e-05,
-            "min": -36000,
-            "max": 1
+            "value": "throttle",
+            "max": 0,
+            "ratio": -5,
+            "fmax": 0.5
           }
         ]
       },
@@ -988,16 +1002,94 @@
         "node": "reverserL2",
         "animations": [
           {
+            "type": "rotate",
+            "axis": "Y",
+            "value": "throttle",
+            "max": 0,
+            "ratio": 700,
+            "fmin": -70
+          }
+        ]
+      },
+      {
+        "name": "reverserL2T",
+        "node": "reverserL2T",
+        "animations": [
+          {
             "type": "translate",
             "axis": [
-              1,
+              -1,
               0,
               0
             ],
-            "value": "thrust",
-            "ratio": 1e-05,
-            "min": -36000,
-            "max": 1
+            "value": "throttle",
+            "max": 0,
+            "ratio": -5,
+            "fmax": 0.5
+          }
+        ]
+      },
+      {
+        "name": "reverserR1",
+        "node": "reverserR1",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "Y",
+            "value": "throttle",
+            "max": 0,
+            "ratio": -700,
+            "fmax": 70
+          }
+        ]
+      },
+      {
+        "name": "reverserR1T",
+        "node": "reverserR1T",
+        "animations": [
+          {
+            "type": "translate",
+            "axis": [
+              -1,
+              0,
+              0
+            ],
+            "value": "throttle",
+            "max": 0,
+            "ratio": -5,
+            "fmax": 0.5
+          }
+        ]
+      },
+      {
+        "name": "reverserR2",
+        "node": "reverserR2",
+        "animations": [
+          {
+            "type": "rotate",
+            "axis": "Y",
+            "value": "throttle",
+            "max": 0,
+            "ratio": 700,
+            "fmin": -70
+          }
+        ]
+      },
+      {
+        "name": "reverserR2T",
+        "node": "reverserR2T",
+        "animations": [
+          {
+            "type": "translate",
+            "axis": [
+              -1,
+              0,
+              0
+            ],
+            "value": "throttle",
+            "max": 0,
+            "ratio": -5,
+            "fmax": 0.5
           }
         ]
       },
@@ -1390,42 +1482,6 @@
             "axis": "X",
             "value": "prop",
             "ratio": 1
-          }
-        ]
-      },
-      {
-        "name": "reverserR1",
-        "node": "reverserR1",
-        "animations": [
-          {
-            "type": "translate",
-            "axis": [
-              1,
-              0,
-              0
-            ],
-            "value": "thrust",
-            "ratio": 1e-05,
-            "min": -36000,
-            "max": 1
-          }
-        ]
-      },
-      {
-        "name": "reverserR2",
-        "node": "reverserR2",
-        "animations": [
-          {
-            "type": "translate",
-            "axis": [
-              1,
-              0,
-              0
-            ],
-            "value": "thrust",
-            "ratio": 1e-05,
-            "min": -36000,
-            "max": 1
           }
         ]
       },
