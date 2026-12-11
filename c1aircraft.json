@@ -973,8 +973,8 @@
             "type": "rotate",
             "axis": "Y",
             "value": "thrust",
-            "min": -100,
-            "max": -0.001,
+            "min": 0.001,
+            "max": 46.7,
             "ratio": -0.467
           }
         ]
@@ -991,8 +991,8 @@
               0
             ],
             "value": "thrust",
-            "min": -100,
-            "max": -0.001,
+            "min": 0.0001,
+            "max": 0.5,
             "ratio": -0.005
           }
         ]
@@ -1005,7 +1005,7 @@
             "type": "rotate",
             "axis": "Y",
             "value": "thrust",
-            "min": -100,
+            "min": -46.7,
             "max": -0.001,
             "ratio": 0.467
           }
@@ -1023,8 +1023,8 @@
               0
             ],
             "value": "thrust",
-            "min": -100,
-            "max": -0.001,
+            "min": 0.0001,
+            "max": 0.5,
             "ratio": -0.005
           }
         ]
@@ -1037,8 +1037,8 @@
             "type": "rotate",
             "axis": "Y",
             "value": "thrust",
-            "min": -100,
-            "max": -0.001,
+            "min": 0.001,
+            "max": 46.7,
             "ratio": -0.467
           }
         ]
@@ -1055,8 +1055,8 @@
               0
             ],
             "value": "thrust",
-            "min": -100,
-            "max": -0.001,
+            "min": 0.0001,
+            "max": 0.5,
             "ratio": -0.005
           }
         ]
@@ -1069,7 +1069,7 @@
             "type": "rotate",
             "axis": "Y",
             "value": "thrust",
-            "min": -100,
+            "min": -46.7,
             "max": -0.001,
             "ratio": 0.467
           }
@@ -1087,8 +1087,8 @@
               0
             ],
             "value": "thrust",
-            "min": -100,
-            "max": -0.001,
+            "min": 0.0001,
+            "max": 0.5,
             "ratio": -0.005
           }
         ]
