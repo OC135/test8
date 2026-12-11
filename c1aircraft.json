@@ -973,7 +973,7 @@
             "type": "rotate",
             "axis": "Y",
             "function": "{var v=geofs.animation.values;var tgt=(v.thrust<-100)?1:0;var now=Date.now();var last=geofs._c1RevT||now;geofs._c1RevT=now;var dt=Math.min(0.2,Math.max(0,(now-last)/1000));var s=geofs._c1Rev||0;var step=dt/1.5;s=(tgt>s)?Math.min(tgt,s+step):Math.max(tgt,s-step);geofs._c1Rev=s;return s;}",
-            "ratio": 85
+            "ratio": 65
           }
         ]
       },
@@ -1001,7 +1001,7 @@
             "type": "rotate",
             "axis": "Y",
             "function": "{var v=geofs.animation.values;var tgt=(v.thrust<-100)?1:0;var now=Date.now();var last=geofs._c1RevT||now;geofs._c1RevT=now;var dt=Math.min(0.2,Math.max(0,(now-last)/1000));var s=geofs._c1Rev||0;var step=dt/1.5;s=(tgt>s)?Math.min(tgt,s+step):Math.max(tgt,s-step);geofs._c1Rev=s;return s;}",
-            "ratio": -85
+            "ratio": -65
           }
         ]
       },
@@ -1029,7 +1029,7 @@
             "type": "rotate",
             "axis": "Y",
             "function": "{var v=geofs.animation.values;var tgt=(v.thrust<-100)?1:0;var now=Date.now();var last=geofs._c1RevT||now;geofs._c1RevT=now;var dt=Math.min(0.2,Math.max(0,(now-last)/1000));var s=geofs._c1Rev||0;var step=dt/1.5;s=(tgt>s)?Math.min(tgt,s+step):Math.max(tgt,s-step);geofs._c1Rev=s;return s;}",
-            "ratio": 85
+            "ratio": 65
           }
         ]
       },
@@ -1057,7 +1057,7 @@
             "type": "rotate",
             "axis": "Y",
             "function": "{var v=geofs.animation.values;var tgt=(v.thrust<-100)?1:0;var now=Date.now();var last=geofs._c1RevT||now;geofs._c1RevT=now;var dt=Math.min(0.2,Math.max(0,(now-last)/1000));var s=geofs._c1Rev||0;var step=dt/1.5;s=(tgt>s)?Math.min(tgt,s+step):Math.max(tgt,s-step);geofs._c1Rev=s;return s;}",
-            "ratio": -85
+            "ratio": -65
           }
         ]
       },
