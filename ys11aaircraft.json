@@ -1,9 +1,9 @@
 [
     {
-        "comment": "// YS-11A (NAMC) - twin Rolls-Royce Dart turboprop. Model: acftys11a5.glb (nose +X like original, English node names, hinge pivots, opaque materials). Based on KC-135R definition structure.",
-        "mass": 21000,
-        "dragFactor": 2.0,
-        "tensorFactor": 0.01,
+        "comment": "// YS-11A (NAMC). Values = real YS-11A x (KC-135R json / real KC-135R) ratios. Model: acftys11a5.glb (nose +X).",
+        "mass": 16750,
+        "dragFactor": 2.55,
+        "tensorFactor": 0.005,
         "com": [
             0,
             1.9,
@@ -114,7 +114,7 @@
                     0,
                     0
                 ],
-                "area": 14,
+                "area": 14.3,
                 "forceDirection": "X",
                 "points": {
                     "forceSourcePoint": [
@@ -214,12 +214,13 @@
                         5.22,
                         -2.36
                     ]
-                ]
+                ],
+                "buoyancy": 5360
             },
             {
                 "name": "leftwing",
                 "type": "airfoil",
-                "area": 43,
+                "area": 39.8,
                 "forceDirection": "Z",
                 "points": {
                     "forceSourcePoint": [
@@ -228,14 +229,14 @@
                         -0.5
                     ]
                 },
-                "stallIncidence": 18,
-                "zeroLiftIncidence": 10,
+                "stallIncidence": 22,
+                "zeroLiftIncidence": 11,
                 "stalls": true
             },
             {
                 "name": "rightwing",
                 "type": "airfoil",
-                "area": 43,
+                "area": 39.8,
                 "forceDirection": "Z",
                 "points": {
                     "forceSourcePoint": [
@@ -244,8 +245,8 @@
                         -0.5
                     ]
                 },
-                "stallIncidence": 18,
-                "zeroLiftIncidence": 10,
+                "stallIncidence": 22,
+                "zeroLiftIncidence": 11,
                 "stalls": true
             },
             {
@@ -256,7 +257,7 @@
                     -0.1,
                     0
                 ],
-                "area": 2.5,
+                "area": 2.6,
                 "forceDirection": "Z",
                 "points": {
                     "forceSourcePoint": [
@@ -270,7 +271,7 @@
                         "type": "rotate",
                         "axis": "X",
                         "value": "roll",
-                        "ratio": -25
+                        "ratio": -30
                     }
                 ]
             },
@@ -282,7 +283,7 @@
                     -0.1,
                     0
                 ],
-                "area": 2.5,
+                "area": 2.6,
                 "forceDirection": "Z",
                 "points": {
                     "forceSourcePoint": [
@@ -296,7 +297,7 @@
                         "type": "rotate",
                         "axis": "X",
                         "value": "roll",
-                        "ratio": 25
+                        "ratio": 30
                     }
                 ]
             },
@@ -308,7 +309,7 @@
                         "type": "rotate",
                         "axis": "Z",
                         "value": "roll",
-                        "ratio": -25
+                        "ratio": -30
                     }
                 ]
             },
@@ -320,7 +321,7 @@
                         "type": "rotate",
                         "axis": "Z",
                         "value": "roll",
-                        "ratio": 25
+                        "ratio": 30
                     }
                 ]
             },
@@ -332,8 +333,8 @@
                     -0.4,
                     -0.6
                 ],
-                "liftFactor": 15,
-                "dragFactor": 1,
+                "liftFactor": 34.4,
+                "dragFactor": 2.0,
                 "forceDirection": "Z",
                 "points": {
                     "forceSourcePoint": [
@@ -347,7 +348,7 @@
                         "type": "rotate",
                         "axis": "X",
                         "value": "flapsPosition",
-                        "ratio": -12
+                        "ratio": -9.33
                     }
                 ]
             },
@@ -359,8 +360,8 @@
                     -0.4,
                     -0.6
                 ],
-                "liftFactor": 15,
-                "dragFactor": 1,
+                "liftFactor": 34.4,
+                "dragFactor": 2.0,
                 "forceDirection": "Z",
                 "points": {
                     "forceSourcePoint": [
@@ -374,7 +375,7 @@
                         "type": "rotate",
                         "axis": "X",
                         "value": "flapsPosition",
-                        "ratio": -12
+                        "ratio": -9.33
                     }
                 ]
             },
@@ -429,7 +430,7 @@
             {
                 "name": "horizontalstab",
                 "type": "airfoil",
-                "area": 22,
+                "area": 23.0,
                 "forceDirection": "Z",
                 "points": {
                     "forceSourcePoint": [
@@ -442,7 +443,7 @@
             {
                 "name": "verticalstab",
                 "type": "airfoil",
-                "area": 12,
+                "area": 20.2,
                 "forceDirection": "X",
                 "points": {
                     "forceSourcePoint": [
@@ -462,7 +463,7 @@
                 ],
                 "liftFactor": 60,
                 "dragFactor": 0,
-                "area": 3,
+                "area": 3.9,
                 "forceDirection": "Z",
                 "points": {
                     "forceSourcePoint": [
@@ -490,7 +491,7 @@
                 ],
                 "liftFactor": 60,
                 "dragFactor": 0,
-                "area": 3,
+                "area": 3.9,
                 "forceDirection": "Z",
                 "points": {
                     "forceSourcePoint": [
@@ -540,9 +541,9 @@
                     -11.6,
                     3.5
                 ],
-                "liftFactor": 50,
+                "liftFactor": 59,
                 "dragFactor": 0,
-                "area": 2.5,
+                "area": 7.0,
                 "forceDirection": "X",
                 "points": {
                     "forceSourcePoint": [
@@ -575,8 +576,8 @@
             {
                 "name": "engine1",
                 "type": "engine",
-                "thrust": 30000,
-                "reverseThrust": 12000,
+                "thrust": 45100,
+                "reverseThrust": 27600,
                 "forceDirection": "Y",
                 "contrail": false,
                 "points": {
@@ -590,8 +591,8 @@
             {
                 "name": "engine2",
                 "type": "engine",
-                "thrust": 30000,
-                "reverseThrust": 12000,
+                "thrust": 45100,
+                "reverseThrust": 27600,
                 "forceDirection": "Y",
                 "contrail": false,
                 "points": {
@@ -844,7 +845,7 @@
                     0
                 ],
                 "liftFactor": 0,
-                "dragFactor": 2,
+                "dragFactor": 2.9,
                 "forceDirection": "Z",
                 "points": {
                     "forceSourcePoint": [
@@ -976,7 +977,7 @@
         ],
         "contactProperties": {
             "wheel": {
-                "frictionCoef": 3,
+                "frictionCoef": 5.7,
                 "dynamicFriction": 0.01,
                 "rollingFriction": 2e-05,
                 "lockSpeed": 0.008,
