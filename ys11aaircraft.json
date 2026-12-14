@@ -225,7 +225,7 @@
                 "points": {
                     "forceSourcePoint": [
                         -7,
-                        -0.2,
+                        -0.05,
                         -0.5
                     ]
                 },
@@ -241,7 +241,7 @@
                 "points": {
                     "forceSourcePoint": [
                         7,
-                        -0.2,
+                        -0.05,
                         -0.5
                     ]
                 },
@@ -330,7 +330,7 @@
                 "type": "airfoil",
                 "position": [
                     -5.8,
-                    -1.6,
+                    -1.0,
                     -0.6
                 ],
                 "liftFactor": 34.4,
@@ -357,7 +357,7 @@
                 "type": "airfoil",
                 "position": [
                     5.8,
-                    -1.6,
+                    -1.0,
                     -0.6
                 ],
                 "liftFactor": 34.4,
@@ -463,7 +463,7 @@
                 ],
                 "liftFactor": 60,
                 "dragFactor": 0,
-                "area": 5.0,
+                "area": 6.5,
                 "forceDirection": "Z",
                 "points": {
                     "forceSourcePoint": [
@@ -491,7 +491,7 @@
                 ],
                 "liftFactor": 60,
                 "dragFactor": 0,
-                "area": 5.0,
+                "area": 6.5,
                 "forceDirection": "Z",
                 "points": {
                     "forceSourcePoint": [
