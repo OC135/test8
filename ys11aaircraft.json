@@ -1,5 +1,5 @@
 [{
-    "comment": "// YS-11A (NAMC) - twin Rolls-Royce Dart turboprop. Model: acftys11a3.glb (converted: nose +Y, Z up, hinge pivots). Based on KC-135R definition structure.",
+    "comment": "// YS-11A (NAMC) - twin Rolls-Royce Dart turboprop. Model: acftys11a3.glb (nose +X like original, English node names, hinge pivots, opaque materials). Based on KC-135R definition structure.",
     "mass": 21000,
     "dragFactor": 2.0,
     "tensorFactor": 0.01,
