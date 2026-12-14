@@ -696,7 +696,19 @@
                     "ratio": 1,
                     "stiffness": 30,
                     "damping": 3
-                }
+                },
+                "animations": [
+                    {
+                        "type": "translate",
+                        "axis": [
+                            0,
+                            0,
+                            1
+                        ],
+                        "value": "gearPosition",
+                        "ratio": 1.5
+                    }
+                ]
             },
             {
                 "name": "mainWheelR",
@@ -719,7 +731,19 @@
                     "ratio": 1,
                     "stiffness": 30,
                     "damping": 3
-                }
+                },
+                "animations": [
+                    {
+                        "type": "translate",
+                        "axis": [
+                            0,
+                            0,
+                            1
+                        ],
+                        "value": "gearPosition",
+                        "ratio": 1.5
+                    }
+                ]
             },
             {
                 "name": "main_wheels_L",
@@ -789,8 +813,8 @@
                     {
                         "type": "rotate",
                         "axis": "Y",
-                        "function": "{return geofs.animation.values['groundContact'] ? geofs.animation.values['yaw'] : 0}",
-                        "ratio": 50
+                        "value": "yaw",
+                        "ratio": 70
                     }
                 ]
             },
@@ -815,7 +839,25 @@
                     "ratio": 1,
                     "stiffness": 15,
                     "damping": 2
-                }
+                },
+                "animations": [
+                    {
+                        "type": "rotate",
+                        "axis": "Z",
+                        "value": "yaw",
+                        "ratio": 70
+                    },
+                    {
+                        "type": "translate",
+                        "axis": [
+                            0,
+                            0,
+                            1
+                        ],
+                        "value": "gearPosition",
+                        "ratio": 1.5
+                    }
+                ]
             },
             {
                 "name": "frontGearFake",
@@ -831,6 +873,24 @@
                         0,
                         -0.383
                     ]
+                ],
+                "animations": [
+                    {
+                        "type": "translate",
+                        "axis": [
+                            0,
+                            0,
+                            1
+                        ],
+                        "value": "gearPosition",
+                        "ratio": 1.5
+                    },
+                    {
+                        "type": "rotate",
+                        "axis": "Z",
+                        "value": "yaw",
+                        "ratio": 60
+                    }
                 ]
             },
             {
