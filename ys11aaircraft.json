@@ -1,13 +1,13 @@
 [
     {
-        "comment": "// YS-11A (NAMC). Values = real YS-11A x (KC-135R json / real KC-135R) ratios. Model: acftys11a5.glb (nose +X).",
+        "comment": "// YS-11A (NAMC). Values = real YS-11A x (KC-135R json / real KC-135R) ratios. Model: acftys11a6.glb (nose +X). Origin moved to CG (com 0).",
         "mass": 16750,
         "dragFactor": 2.55,
         "tensorFactor": 0.005,
         "com": [
             0,
-            1.9,
-            -0.4
+            0,
+            0
         ],
         "gearTravelTime": 8,
         "flapsTravelTime": 5,
@@ -71,7 +71,7 @@
                     0,
                     0
                 ],
-                "model": "acftys11a5.glb"
+                "model": "acftys11a6.glb"
             },
             {
                 "name": "fuselage",
@@ -111,7 +111,7 @@
                 "type": "airfoil",
                 "position": [
                     0,
-                    0,
+                    -1.9,
                     0
                 ],
                 "area": 14.3,
@@ -225,7 +225,7 @@
                 "points": {
                     "forceSourcePoint": [
                         -7,
-                        1.7,
+                        -0.2,
                         -0.5
                     ]
                 },
@@ -241,7 +241,7 @@
                 "points": {
                     "forceSourcePoint": [
                         7,
-                        1.7,
+                        -0.2,
                         -0.5
                     ]
                 },
@@ -254,7 +254,7 @@
                 "type": "airfoil",
                 "position": [
                     -12.66,
-                    -0.1,
+                    -2.0,
                     0
                 ],
                 "area": 2.6,
@@ -280,7 +280,7 @@
                 "type": "airfoil",
                 "position": [
                     12.66,
-                    -0.1,
+                    -2.0,
                     0
                 ],
                 "area": 2.6,
@@ -330,7 +330,7 @@
                 "type": "airfoil",
                 "position": [
                     -5.8,
-                    -0.4,
+                    -2.3,
                     -0.6
                 ],
                 "liftFactor": 34.4,
@@ -357,7 +357,7 @@
                 "type": "airfoil",
                 "position": [
                     5.8,
-                    -0.4,
+                    -2.3,
                     -0.6
                 ],
                 "liftFactor": 34.4,
@@ -435,7 +435,7 @@
                 "points": {
                     "forceSourcePoint": [
                         0,
-                        -11.2,
+                        -13.1,
                         0.65
                     ]
                 }
@@ -448,7 +448,7 @@
                 "points": {
                     "forceSourcePoint": [
                         0,
-                        -10.5,
+                        -12.4,
                         2.8
                     ]
                 }
@@ -458,7 +458,7 @@
                 "type": "airfoil",
                 "position": [
                     -3.28,
-                    -12.0,
+                    -13.9,
                     0.65
                 ],
                 "liftFactor": 60,
@@ -486,7 +486,7 @@
                 "type": "airfoil",
                 "position": [
                     3.28,
-                    -12.0,
+                    -13.9,
                     0.65
                 ],
                 "liftFactor": 60,
@@ -538,7 +538,7 @@
                 "type": "airfoil",
                 "position": [
                     0,
-                    -11.6,
+                    -13.5,
                     3.5
                 ],
                 "liftFactor": 59,
@@ -583,7 +583,7 @@
                 "points": {
                     "forceSourcePoint": [
                         -4.145,
-                        5.2,
+                        3.3,
                         -0.19
                     ]
                 }
@@ -598,7 +598,7 @@
                 "points": {
                     "forceSourcePoint": [
                         4.145,
-                        5.2,
+                        3.3,
                         -0.19
                     ]
                 }
@@ -680,7 +680,7 @@
                 "type": "wheel",
                 "position": [
                     -4.145,
-                    0.661,
+                    -1.239,
                     -2.324
                 ],
                 "collisionPoints": [
@@ -703,7 +703,7 @@
                 "type": "wheel",
                 "position": [
                     4.145,
-                    0.661,
+                    -1.239,
                     -2.324
                 ],
                 "collisionPoints": [
@@ -789,7 +789,7 @@
                 "type": "wheel",
                 "position": [
                     0,
-                    9.788,
+                    7.888,
                     -2.432
                 ],
                 "collisionPoints": [
@@ -812,7 +812,7 @@
                 "type": "wheel",
                 "position": [
                     0,
-                    9.788,
+                    7.888,
                     -2.432
                 ],
                 "collisionPoints": [
@@ -841,7 +841,7 @@
                 "type": "airfoil",
                 "position": [
                     0,
-                    0,
+                    -1.9,
                     0
                 ],
                 "liftFactor": 0,
@@ -880,7 +880,7 @@
                 ],
                 "position": [
                     -15.6,
-                    0.5,
+                    -1.4,
                     0.05
                 ]
             },
@@ -895,7 +895,7 @@
                 ],
                 "position": [
                     15.6,
-                    0.5,
+                    -1.4,
                     0.05
                 ]
             },
@@ -910,7 +910,7 @@
                 ],
                 "position": [
                     0,
-                    -13.05,
+                    -14.95,
                     0.62
                 ]
             },
@@ -925,7 +925,7 @@
                 ],
                 "position": [
                     -15.6,
-                    0.3,
+                    -1.6,
                     0.05
                 ]
             },
@@ -940,7 +940,7 @@
                 ],
                 "position": [
                     15.6,
-                    0.3,
+                    -1.6,
                     0.05
                 ]
             },
@@ -955,7 +955,7 @@
                 ],
                 "position": [
                     0,
-                    2.0,
+                    0.1,
                     1.36
                 ]
             },
@@ -970,7 +970,7 @@
                 ],
                 "position": [
                     0,
-                    -3.0,
+                    -4.9,
                     -1.4
                 ]
             }
@@ -1116,7 +1116,7 @@
             "cockpit": {
                 "position": [
                     -0.45,
-                    9.6,
+                    7.7,
                     0.5
                 ],
                 "orientation": [
@@ -1129,7 +1129,7 @@
             "Left wing": {
                 "position": [
                     -1.3,
-                    -1.5,
+                    -3.4,
                     0.4
                 ],
                 "orientation": [
@@ -1141,7 +1141,7 @@
             "Right wing": {
                 "position": [
                     1.3,
-                    -1.5,
+                    -3.4,
                     0.4
                 ],
                 "orientation": [
@@ -1153,7 +1153,7 @@
             "Bottom": {
                 "position": [
                     0,
-                    -3,
+                    -4.9,
                     -1.7
                 ],
                 "orientation": [
@@ -1165,7 +1165,7 @@
             "Tail": {
                 "position": [
                     0,
-                    -14,
+                    -15.9,
                     6.5
                 ],
                 "orientation": [
