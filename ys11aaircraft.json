@@ -1,6 +1,6 @@
 [
     {
-        "comment": "// YS-11A (NAMC). Values = real YS-11A x (KC-135R json / real KC-135R) ratios. Model: acftys11a7.glb (nose +X). Origin moved to CG (com 0). Prop/sound setup from Fokker F27.",
+        "comment": "// YS-11A (NAMC). Values = real YS-11A x (KC-135R json / real KC-135R) ratios. Model: acftys11a6.glb (nose +X). Origin moved to CG (com 0). Sounds/engine timing from Fokker F27.",
         "mass": 16750,
         "dragFactor": 2.55,
         "tensorFactor": 0.005,
@@ -71,7 +71,7 @@
                     0,
                     0
                 ],
-                "model": "acftys11a7.glb"
+                "model": "acftys11a6.glb"
             },
             {
                 "name": "fuselage",
@@ -330,7 +330,7 @@
                 "type": "airfoil",
                 "position": [
                     -5.8,
-                    -2.3,
+                    -1.6,
                     -0.6
                 ],
                 "liftFactor": 34.4,
@@ -357,7 +357,7 @@
                 "type": "airfoil",
                 "position": [
                     5.8,
-                    -2.3,
+                    -1.6,
                     -0.6
                 ],
                 "liftFactor": 34.4,
@@ -463,7 +463,7 @@
                 ],
                 "liftFactor": 60,
                 "dragFactor": 0,
-                "area": 3.9,
+                "area": 5.0,
                 "forceDirection": "Z",
                 "points": {
                     "forceSourcePoint": [
@@ -476,8 +476,8 @@
                     {
                         "type": "rotate",
                         "axis": "X",
-                        "value": "rawPitch",
-                        "ratio": 25
+                        "value": "pitch",
+                        "ratio": 30
                     }
                 ]
             },
@@ -491,7 +491,7 @@
                 ],
                 "liftFactor": 60,
                 "dragFactor": 0,
-                "area": 3.9,
+                "area": 5.0,
                 "forceDirection": "Z",
                 "points": {
                     "forceSourcePoint": [
@@ -504,8 +504,8 @@
                     {
                         "type": "rotate",
                         "axis": "X",
-                        "value": "rawPitch",
-                        "ratio": 25
+                        "value": "pitch",
+                        "ratio": 30
                     }
                 ]
             },
@@ -516,8 +516,8 @@
                     {
                         "type": "rotate",
                         "axis": "Z",
-                        "value": "rawPitch",
-                        "ratio": 25
+                        "value": "pitch",
+                        "ratio": 30
                     }
                 ]
             },
@@ -528,8 +528,8 @@
                     {
                         "type": "rotate",
                         "axis": "Z",
-                        "value": "rawPitch",
-                        "ratio": 25
+                        "value": "pitch",
+                        "ratio": 30
                     }
                 ]
             },
@@ -612,26 +612,9 @@
                         "axis": "X",
                         "value": "prop",
                         "ratio": 1
-                    },
-                    {
-                        "type": "hide",
-                        "value": "rpm",
-                        "threshold": 1300
                     }
                 ],
                 "type": "none"
-            },
-            {
-                "name": "prop_blur_L",
-                "type": "none",
-                "node": "prop_blur_L",
-                "animations": [
-                    {
-                        "type": "show",
-                        "value": "rpm",
-                        "threshold": 1300
-                    }
-                ]
             },
             {
                 "name": "prop_R",
@@ -642,26 +625,9 @@
                         "axis": "X",
                         "value": "prop",
                         "ratio": 1
-                    },
-                    {
-                        "type": "hide",
-                        "value": "rpm",
-                        "threshold": 1300
                     }
                 ],
                 "type": "none"
-            },
-            {
-                "name": "prop_blur_R",
-                "type": "none",
-                "node": "prop_blur_R",
-                "animations": [
-                    {
-                        "type": "show",
-                        "value": "rpm",
-                        "threshold": 1300
-                    }
-                ]
             },
             {
                 "name": "main_lift_L",
