@@ -1,6 +1,6 @@
 [
     {
-        "comment": "// YS-11A (NAMC). Values = real YS-11A x (KC-135R json / real KC-135R) ratios. Model: acftys11a6.glb (nose +X). Origin moved to CG (com 0).",
+        "comment": "// YS-11A (NAMC). Values = real YS-11A x (KC-135R json / real KC-135R) ratios. Model: acftys11a7.glb (nose +X). Origin moved to CG (com 0). Prop/sound setup from Fokker F27.",
         "mass": 16750,
         "dragFactor": 2.55,
         "tensorFactor": 0.005,
@@ -15,11 +15,11 @@
         "reverse": true,
         "zeroRPMAltitude": 15000,
         "minRPM": 1000,
-        "maxRPM": 10000,
-        "driveRatio": 0.14,
-        "engineInertia": 1.2,
-        "startupTime": 20,
-        "shutdownTime": 20,
+        "maxRPM": 9998,
+        "driveRatio": 0.15,
+        "engineInertia": 2,
+        "startupTime": 4,
+        "shutdownTime": 4,
         "brakeDamping": 2,
         "startAltitude": 2.9,
         "startTilt": 0,
@@ -71,7 +71,7 @@
                     0,
                     0
                 ],
-                "model": "acftys11a6.glb"
+                "model": "acftys11a7.glb"
             },
             {
                 "name": "fuselage",
@@ -612,6 +612,24 @@
                         "axis": "X",
                         "value": "prop",
                         "ratio": 1
+                    },
+                    {
+                        "type": "hide",
+                        "value": "rpm",
+                        "threshold": 1300
+                    }
+                ],
+                "type": "none"
+            },
+            {
+                "name": "prop_blur_L",
+                "type": "none",
+                "node": "prop_blur_L",
+                "animations": [
+                    {
+                        "type": "show",
+                        "value": "rpm",
+                        "threshold": 1300
                     }
                 ]
             },
@@ -624,6 +642,24 @@
                         "axis": "X",
                         "value": "prop",
                         "ratio": 1
+                    },
+                    {
+                        "type": "hide",
+                        "value": "rpm",
+                        "threshold": 1300
+                    }
+                ],
+                "type": "none"
+            },
+            {
+                "name": "prop_blur_R",
+                "type": "none",
+                "node": "prop_blur_R",
+                "animations": [
+                    {
+                        "type": "show",
+                        "value": "rpm",
+                        "threshold": 1300
                     }
                 ]
             },
@@ -1068,39 +1104,17 @@
         "sounds": [
             {
                 "id": "rpm1",
-                "file": "sounds/737/rpm0.ogg",
+                "file": "sounds/an140/rpm1.mp3",
+                "cut": [
+                    0,
+                    0
+                ],
                 "effects": {
                     "volume": {
                         "value": "rpm",
                         "ramp": [
-                            800,
-                            950,
-                            2500,
-                            3500
-                        ]
-                    },
-                    "pitch": {
-                        "value": "rpm",
-                        "ramp": [
-                            0,
-                            20000,
-                            20000,
-                            20000
-                        ],
-                        "ratio": 1,
-                        "offset": 1
-                    }
-                }
-            },
-            {
-                "id": "rpm2",
-                "file": "sounds/737/rpm1.ogg",
-                "effects": {
-                    "volume": {
-                        "value": "rpm",
-                        "ramp": [
+                            500,
                             1000,
-                            2500,
                             10000,
                             10000
                         ]
@@ -1108,45 +1122,18 @@
                     "pitch": {
                         "value": "rpm",
                         "ramp": [
-                            0,
-                            20000,
-                            20000,
-                            20000
-                        ],
-                        "ratio": 1.5,
-                        "offset": 1
-                    }
-                }
-            },
-            {
-                "id": "rpm3",
-                "file": "sounds/737/rpm2.ogg",
-                "effects": {
-                    "volume": {
-                        "value": "rpm",
-                        "ramp": [
-                            6000,
-                            20000,
-                            20000,
-                            20000
-                        ]
-                    },
-                    "pitch": {
-                        "value": "rpm",
-                        "ramp": [
                             1000,
                             20000,
                             20000,
                             20000
                         ],
-                        "ratio": 1,
                         "offset": 1
                     }
                 }
             },
             {
                 "id": "rolling",
-                "file": "sounds/tyres/rolling1.ogg",
+                "file": "sounds/tyres/rolling1.mp3",
                 "fadeDuration": 500,
                 "effects": {
                     "volume": {
@@ -1162,7 +1149,7 @@
             },
             {
                 "id": "touch1",
-                "file": "sounds/tyres/touch1.ogg",
+                "file": "sounds/tyres/touch1.mp3",
                 "effects": {
                     "start": {
                         "value": "maxAngularVRatio",
@@ -1172,11 +1159,11 @@
             },
             {
                 "id": "startup",
-                "file": "sounds/737/startup.ogg"
+                "file": "sounds/an140/startup.mp3"
             },
             {
                 "id": "shutdown",
-                "file": "sounds/737/shutdown.ogg"
+                "file": "sounds/an140/shutdown.mp3"
             }
         ],
         "cameras": {
