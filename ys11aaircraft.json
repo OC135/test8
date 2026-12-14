@@ -1,6 +1,6 @@
 [
     {
-        "comment": "// YS-11A (NAMC). Values = real YS-11A x (KC-135R json / real KC-135R) ratios. Model: acftys11a6.glb (nose +X). Origin moved to CG (com 0). Sounds/engine timing from Fokker F27.",
+        "comment": "// YS-11A (NAMC). Values = real YS-11A x (KC-135R json / real KC-135R) ratios. Model: acftys11a10.glb (nose +X). Origin moved to CG (com 0). Sounds/engine timing from Fokker F27.",
         "mass": 16750,
         "dragFactor": 2.55,
         "tensorFactor": 0.005,
@@ -71,7 +71,7 @@
                     0,
                     0
                 ],
-                "model": "acftys11a6.glb"
+                "model": "acftys11a10.glb"
             },
             {
                 "name": "fuselage",
