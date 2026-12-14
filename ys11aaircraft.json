@@ -731,6 +731,11 @@
                         "axis": "Z",
                         "value": "mainWheelLRotation",
                         "ratio": 2
+                    },
+                    {
+                        "type": "show",
+                        "value": "gearPosition",
+                        "lt": 1
                     }
                 ]
             },
@@ -744,6 +749,11 @@
                         "axis": "Z",
                         "value": "mainWheelRRotation",
                         "ratio": 2
+                    },
+                    {
+                        "type": "show",
+                        "value": "gearPosition",
+                        "lt": 1
                     }
                 ]
             },
