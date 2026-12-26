@@ -29,9 +29,9 @@
                 "name": "root",
                 "type": "root",
                 "position": [0, 0, 0],
-                "model": "acfttype102.glb",
+                "model": "acfttype103.glb",
                 "forceZup": true,
-                "gltf2model": {"url": "acfttype102.glb", "forceZup": true}
+                "gltf2model": {"url": "acfttype103.glb", "forceZup": true}
             },
             {
                 "name": "body",
