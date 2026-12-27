@@ -29,9 +29,9 @@
                 "name": "root",
                 "type": "root",
                 "position": [0, 0, 0],
-                "model": "acftt90m3.glb",
+                "model": "acftt90m4.glb",
                 "forceZup": true,
-                "gltf2model": {"url": "acftt90m3.glb", "forceZup": true}
+                "gltf2model": {"url": "acftt90m4.glb", "forceZup": true}
             },
             {
                 "name": "body",
