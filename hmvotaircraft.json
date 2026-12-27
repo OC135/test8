@@ -11,8 +11,6 @@
         "engineInertia": 3,
         "startupTime": 3,
         "shutdownTime": 2,
-        "optionalAnimatedPartTravelTime": 0.3,
-        "accessoriesTravelTime": 0.3,
         "flapsSteps": 1,
         "flapsTravelTime": 0.3,
         "brakeDamping": 1.0,
@@ -23,7 +21,7 @@
         "Vspeeds": {"VS0": -1, "VS": -1, "VFE": -1, "VNO": 67, "VNE": 76},
         "autopilot": false,
         "cockpitShadowMapMaxDistance": 50,
-        "instruments": {"optionz": "", "optionx": "", "flaps": "", "brakes": ""},
+        "instruments": {"flaps": "", "brakes": ""},
         "parts": [
             {
                 "name": "root",
