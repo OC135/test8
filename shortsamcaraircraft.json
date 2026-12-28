@@ -1,0 +1,263 @@
+[
+    {
+        "mass": 2770,
+        "dragFactor": 1.2,
+        "inertiaTensor": [0.46, 1.5, 0.44],
+        "tensorFactor": [0.46, 1.5, 0.44],
+        "zeroRPMAltitude": 24000,
+        "minRPM": 700,
+        "maxRPM": 3400,
+        "driveRatio": 0.25,
+        "engineInertia": 3,
+        "startupTime": 3,
+        "shutdownTime": 2,
+        "flapsSteps": 1,
+        "flapsTravelTime": 0.3,
+        "brakeDamping": 1.0,
+        "motionSensitivity": 2,
+        "startAltitude": 0.9,
+        "startTilt": 0,
+        "minimumSpeed": 0,
+        "Vspeeds": {"VS0": -1, "VS": -1, "VFE": -1, "VNO": 67, "VNE": 76},
+        "autopilot": false,
+        "cockpitShadowMapMaxDistance": 50,
+        "optionalAnimatedPartTravelTime": 0.3,
+        "airbrakesTravelTime": 1.2,
+        "accessoriesTravelTime": 0.3,
+        "instruments": {"optionz": "", "optionx": "", "flaps": "", "spoilers": "", "brakes": ""},
+        "parts": [
+            {
+                "name": "root",
+                "type": "root",
+                "position": [0, 0, 0],
+                "model": "shortsamcar2.glb",
+                "forceZup": true,
+                "gltf2model": {"url": "shortsamcar2.glb", "forceZup": true}
+            },
+            {
+                "name": "body",
+                "type": "frame",
+                "position": [0, 0, 0],
+                "forceDirection": "X",
+                "points": {"forceSourcePoint": [0, 0, 0]},
+                "collisionPoints": [
+                    [-0.95, 2.2, -0.1],
+                    [0.95, 2.2, -0.1],
+                    [-1.0, -2.45, -0.1],
+                    [1.0, -2.45, -0.1],
+                    [-0.6, 1.0, -0.35],
+                    [0.6, 1.0, -0.35],
+                    [-0.6, -1.0, -0.35],
+                    [0.6, -1.0, -0.35],
+                    [-0.95, 2.1, 0.25],
+                    [0.95, 2.1, 0.25],
+                    [-0.85, 0.8, 1.23],
+                    [0.85, 0.8, 1.23],
+                    [-0.85, -0.3, 1.23],
+                    [0.85, -0.3, 1.23],
+                    [-1.0, -2.4, 1.23],
+                    [1.0, -2.4, 1.23]
+                ]
+            },
+            {
+                "name": "engineLeft",
+                "type": "engine",
+                "position": [-0.914, 0, -0.8],
+                "thrust": 8000,
+                "forceDirection": "Y",
+                "points": {"forceSourcePoint": [0, 0, 0]},
+                "animations": [
+                    {
+                        "type": "throttle",
+                        "function": "{var g=geofs,A=g.aircraft.instance,v=g.animation.values,D=A.definition,n=performance.now(),S=D.ssm,F=controls.flaps||{},R0=typeof flight=='undefined'?{}:flight,p0=(R0.recorder||{}).playing||(R0.sharing||{}).on,H=controls.gear||{},K=57.29578,c=function(x,a,b){return x<a?a:x>b?b:x},q=function(x){return x-360*Math.round(x/360)};if(!S){S=D.ssm={t:n,s:0,a:0,U:0,e:0,l:0,r:0,m:''};if(!p0){F.target=0;F.position=0;F.positionTarget=undefined;var ab=controls.airbrakes;if(ab){ab.target=0;ab.position=0;ab.armed=0}}}var M=g.camera||{},C=M.currentDefinition,G=M.currentModeName,O=C&&C.orientations,j=O&&(G=='follow'||C.turretLink),eT=function(){var o=-(controls.rawPitch||0);return o>0?Math.min(o*50,c(62-1.25*Math.abs(S.a),37,50)):o*3},sy=function(){if(j&&S.m!==G){O.current[0]=S.a;if(O.last)O.last[0]=S.a}S.m=G},fx=function(){if(j&&C.turretLink){var B=C.ssmb||(C.ssmb=C.position.slice()),cs=Math.cos(S.a/K),sn=Math.sin(S.a/K),by=B[1]+1.5031;C.position=[B[0]*cs+by*sn,by*cs-B[0]*sn-1.5031,B[2]]}v.ssmTurretAz=S.a;v.ssmGunEl=S.e};var lk=function(){if(G=='follow'&&C&&C.lastUsedHtr)C.lastUsedHtr[0]=A.htr[0];S.h=A.htr[0]};if(p0){sy();S.U=((H.position||0)-0.5)*3600;var x0=q(S.U-S.a);S.a=q(S.U);if(j){O.current[0]+=x0;if(O.last)O.last[0]+=x0}lk();S.e=eT();S.p=1;fx()}else if(S.p){S.p=0;S.m=''}var d=Math.min((n-S.t)/1000,0.1);if(d>0.002&&!g.pause){S.t=n;var f=A.object3d.getWorldFrame()[1],V=A.rigidBody.v_linearVelocity,W=A.rigidBody.v_angularVelocity[2],u=V[0]*f[0]+V[1]*f[1]+V[2]*f[2],U=Math.abs(u),T=c(controls.throttle||0,0,1)*(F.target>0?-1:1),y=controls.yaw||0,z=controls.steering||0;if(Math.abs(z)>Math.abs(y))y=z;if(Math.abs(y)<0.03)y=0;var Q=T;S.q=(S.q||0)+(Q-(S.q||0))*Math.min(1,d*(Math.abs(Q)<0.03?4:1.5));T=S.q;S.s+=c(y-S.s,-3*d,3*d);var ks=S.s*Math.min(1/4.6,5/Math.max(U*U,1)),P=v.groundContact?(T*u<0?1:Math.min(1,110000/(16000*Math.max(U,0.1)))):0;if(T<0)P*=c(9.7+u,0,1);v.ssmL=Math.abs(T);v.ssmPL=T<0?-P:P;var Y=[1.7125,-1.7125];for(var i=0;i<2;i++){for(var k=-1;k<2;k+=2)v['ssmA'+(k<0?'L':'R')+(i+1)]=Math.atan(ks*(Y[i]+0.788)/(1-ks*k*0.914))*K}v.ssmSt=Math.atan(ks*2.5)*K*14;var I=Math.abs(Q)<0.03,p=(g.api.renderingSettings&&g.api.renderingSettings.physicsDeltaMs)||10,b=d/c(Math.floor(d*1000/p),1,10);var hh=!I&&U<0.2&&(T*5.776-9.81*f[2])*(Q>0?1:-1)<0.05;D.contactProperties.wheel.lockSpeed=(I||hh)?0.01:0.00001;D.contactProperties.wheel.rollingFriction=hh||(I&&U<0.2&&Math.abs(T)<0.1)?0.5:c((I?1:0.2)*b/(2.45*(U+0.3)),0,0.1);S.l+=(u+W*0.914)*d;S.r+=(u-W*0.914)*d;v.ssmWL=S.l/0.469*K%360;v.ssmWR=S.r/0.469*K%360;if(!p0){sy();var dh=S.h===undefined?0:q(A.htr[0]-S.h);if(Math.abs(dh)>20)dh=0;lk();var X=(controls.optionalAnimatedPart||{}).target>0,Z=(controls.accessories||{}).target>0,a=S.a;if(j&&X&&!Z){O.current[0]-=dh;if(O.last)O.last[0]-=dh}if(!Z)a=X?(j?q(O.current[0]):S.a):0;a=c(a,-95,95);var x=c(a-S.a,-45*d,45*d);S.a+=x;S.U=S.a;H.position=0.5+S.U/3600;if(j&&(Z||!X)){O.current[0]+=x;if(O.last)O.last[0]+=x}S.e+=c(eT()-S.e,-45*d,45*d);fx()}}return v.ssmL||0}"
+                    },
+                    {"type": "pitch", "value": "ssmPL"}
+                ]
+            },
+            {
+                "name": "engineRight",
+                "type": "engine",
+                "position": [0.914, 0, -0.8],
+                "thrust": 8000,
+                "forceDirection": "Y",
+                "points": {"forceSourcePoint": [0, 0, 0]},
+                "animations": [{"type": "throttle", "value": "ssmL"}, {"type": "pitch", "value": "ssmPL"}]
+            },
+            {"name": "turret", "type": "none", "node": "turret", "animations": [{"type": "rotate", "axis": "Z", "value": "ssmTurretAz", "ratio": 1}]},
+            {
+                "name": "gun",
+                "type": "none",
+                "node": "gun",
+                "parent": "turret",
+                "animations": [{"type": "rotate", "axis": "X", "value": "ssmGunEl", "ratio": -1}]
+            },
+            {
+                "name": "lid1",
+                "type": "none",
+                "node": "lid1",
+                "parent": "gun",
+                "animations": [{"type": "rotate", "axis": "X", "value": "airbrakesPosition", "ratio": 100}]
+            },
+            {
+                "name": "lid2",
+                "type": "none",
+                "node": "lid2",
+                "parent": "gun",
+                "animations": [{"type": "rotate", "axis": "X", "value": "airbrakesPosition", "ratio": 100}]
+            },
+            {
+                "name": "lid3",
+                "type": "none",
+                "node": "lid3",
+                "parent": "gun",
+                "animations": [{"type": "rotate", "axis": "X", "value": "airbrakesPosition", "ratio": 100}]
+            },
+            {
+                "name": "lid4",
+                "type": "none",
+                "node": "lid4",
+                "parent": "gun",
+                "animations": [{"type": "rotate", "axis": "X", "value": "airbrakesPosition", "ratio": 100}]
+            },
+            {"name": "steeringWheel", "type": "none", "node": "steer", "animations": [{"type": "rotate", "axis": "Z", "value": "ssmSt", "ratio": 1}]},
+            {
+                "name": "suspL1",
+                "type": "wheel",
+                "position": [-0.914, 1.712, -0.4],
+                "radius": 0.469,
+                "collisionPoints": [[0, 0, -0.57]],
+                "suspension": {"motion": "translate", "axis": "Z", "ratio": 1, "stiffness": 20.44, "damping": 2.6},
+                "animations": [{"type": "rotate", "axis": "Z", "value": "ssmAL1", "ratio": 1}]
+            },
+            {
+                "name": "wheel1L",
+                "type": "none",
+                "node": "wheel1L",
+                "animations": [
+                    {"type": "translate", "axis": "Z", "value": "suspL1Suspension", "ratio": 1, "offset": -0.12, "fmin": -0.1, "fmax": 0.12},
+                    {"type": "rotate", "axis": "X", "value": "ssmWL", "ratio": 1},
+                    {"type": "rotate", "frame": "parent", "axis": "Z", "value": "ssmAL1", "ratio": 1}
+                ]
+            },
+            {
+                "name": "suspL2",
+                "type": "wheel",
+                "position": [-0.914, -1.712, -0.4],
+                "radius": 0.469,
+                "collisionPoints": [[0, 0, -0.57]],
+                "suspension": {"motion": "translate", "axis": "Z", "ratio": 1, "stiffness": 20.44, "damping": 2.6},
+                "animations": [{"type": "rotate", "axis": "Z", "value": "ssmAL2", "ratio": 1}]
+            },
+            {
+                "name": "wheel2L",
+                "type": "none",
+                "node": "wheel2L",
+                "animations": [
+                    {"type": "translate", "axis": "Z", "value": "suspL2Suspension", "ratio": 1, "offset": -0.12, "fmin": -0.1, "fmax": 0.12},
+                    {"type": "rotate", "axis": "X", "value": "ssmWL", "ratio": 1},
+                    {"type": "rotate", "frame": "parent", "axis": "Z", "value": "ssmAL2", "ratio": 1}
+                ]
+            },
+            {
+                "name": "suspR1",
+                "type": "wheel",
+                "position": [0.914, 1.712, -0.4],
+                "radius": 0.469,
+                "collisionPoints": [[0, 0, -0.57]],
+                "suspension": {"motion": "translate", "axis": "Z", "ratio": 1, "stiffness": 20.44, "damping": 2.6},
+                "animations": [{"type": "rotate", "axis": "Z", "value": "ssmAR1", "ratio": 1}]
+            },
+            {
+                "name": "wheel1R",
+                "type": "none",
+                "node": "wheel1R",
+                "animations": [
+                    {"type": "translate", "axis": "Z", "value": "suspR1Suspension", "ratio": 1, "offset": -0.12, "fmin": -0.1, "fmax": 0.12},
+                    {"type": "rotate", "axis": "X", "value": "ssmWR", "ratio": 1},
+                    {"type": "rotate", "frame": "parent", "axis": "Z", "value": "ssmAR1", "ratio": 1}
+                ]
+            },
+            {
+                "name": "suspR2",
+                "type": "wheel",
+                "position": [0.914, -1.712, -0.4],
+                "radius": 0.469,
+                "collisionPoints": [[0, 0, -0.57]],
+                "suspension": {"motion": "translate", "axis": "Z", "ratio": 1, "stiffness": 20.44, "damping": 2.6},
+                "animations": [{"type": "rotate", "axis": "Z", "value": "ssmAR2", "ratio": 1}]
+            },
+            {
+                "name": "wheel2R",
+                "type": "none",
+                "node": "wheel2R",
+                "animations": [
+                    {"type": "translate", "axis": "Z", "value": "suspR2Suspension", "ratio": 1, "offset": -0.12, "fmin": -0.1, "fmax": 0.12},
+                    {"type": "rotate", "axis": "X", "value": "ssmWR", "ratio": 1},
+                    {"type": "rotate", "frame": "parent", "axis": "Z", "value": "ssmAR2", "ratio": 1}
+                ]
+            },
+            {
+                "name": "leftFrontlight",
+                "light": "landing",
+                "animations": [{"type": "show", "value": "night"}],
+                "position": [-0.73, 2.28, 0.14],
+                "rotation": [5, 0, 0],
+                "size": 1.5,
+                "cone": 25,
+                "intensity": 0.15
+            },
+            {
+                "name": "rightFrontlight",
+                "light": "landing",
+                "animations": [{"type": "show", "value": "night"}],
+                "position": [0.73, 2.28, 0.14],
+                "rotation": [5, 0, 0],
+                "size": 1.5,
+                "cone": 25,
+                "intensity": 0.15
+            },
+            {"name": "leftRearlight", "light": "red", "animations": [{"type": "show", "value": "night"}], "position": [-0.93, -2.54, 0.05]},
+            {"name": "rightRearlight", "light": "red", "animations": [{"type": "show", "value": "night"}], "position": [0.93, -2.54, 0.05]},
+            {"name": "leftStoplight", "light": "red", "animations": [{"type": "show", "value": "brakes"}], "position": [-0.93, -2.54, 0.14]},
+            {"name": "rightStoplight", "light": "red", "animations": [{"type": "show", "value": "brakes"}], "position": [0.93, -2.54, 0.14]}
+        ],
+        "contactProperties": {
+            "wheel": {"frictionCoef": 1.2, "dynamicFriction": 0.1, "rollingFriction": 0.0005, "damping": 1},
+            "frame": {"frictionCoef": 2, "dynamicFriction": 0.1}
+        },
+        "sounds": [
+            {
+                "id": "idle",
+                "file": "sounds/2cv/rpm0.ogg",
+                "effects": {
+                    "stop": {"value": "rpm", "lt": 100},
+                    "volume": {"value": "rpm", "ramp": [0, 500, 9000, 10000]},
+                    "pitch": {"value": "rpm", "ramp": [0, 20000, 20000, 20000], "ratio": 6, "offset": 0.35},
+                    "filter": {"value": "insideView", "valueRamp": [24000, 1200]}
+                }
+            },
+            {
+                "id": "rpm2",
+                "file": "sounds/2cv/rpm1.ogg",
+                "effects": {
+                    "stop": {"value": "rpm", "lt": 100},
+                    "volume": {"value": "groundSpeedKnt", "ramp": [0, 25, 500, 500]},
+                    "pitch": {"value": "groundSpeedKnt", "ratio": 0.01, "offset": 0.45},
+                    "filter": {"value": "insideView", "valueRamp": [24000, 1200]}
+                }
+            },
+            {"id": "startup", "file": "sounds/2cv/startup.ogg"},
+            {"id": "shutdown", "file": "sounds/2cv/shutdown.ogg"}
+        ],
+        "cameras": {
+            "follow": {"distance": 10, "lookAtHeight": 0},
+            "cockpit": {"offsetBounds": [-0.15, 0.15, -0.2, 0.2, -0.1, 0.1], "position": [0.73, 0.1, 0.81], "orientation": [0, -4, 0], "FOV": 1.4},
+            "Passenger": {"position": [-0.73, 0.1, 0.81], "orientation": [0, -4, 0], "nearClipping": true, "rotatable": true, "FOV": 1.4},
+            "Launcher": {"turretLink": true, "position": [0, -3.2, 2.5], "orientation": [0, -3, 0], "nearClipping": true, "rotatable": true, "FOV": 1.4},
+            "Left": {"position": [-7, 0, 0.45], "orientation": [90, -3, 0]},
+            "Wheel": {"position": [-1.7, 3.1, -0.25], "orientation": [155, -3, 0], "nearClipping": true},
+            "Rear": {"position": [0, -7.5, 1.75], "orientation": [0, -9, 0]}
+        },
+        "shadowBox": [2.2, 4.0]
+    }
+]
