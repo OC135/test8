@@ -24,6 +24,7 @@
         "optionalAnimatedPartTravelTime": 0.3,
         "airbrakesTravelTime": 1.2,
         "accessoriesTravelTime": 0.3,
+        "multiplayerSync": {"values": ["ssmTurretAz", "ssmGunEl", "airbrakesPosition"]},
         "instruments": {"optionz": "", "optionx": "", "flaps": "", "spoilers": "", "brakes": ""},
         "parts": [
             {
