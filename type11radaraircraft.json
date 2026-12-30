@@ -26,6 +26,7 @@
         "Vspeeds": {"VS0": -1, "VS": -1, "VFE": -1, "VNO": 52, "VNE": 62},
         "autopilot": false,
         "cockpitShadowMapMaxDistance": 50,
+        "multiplayerSync": {"values": ["r11Az", "r11El", "r11Jk", "r11St", "r11L1", "r11L2", "r11Dr", "r11Sw", "r11On"], "wrap": ["r11Az", "r11Sw"]},
         "instruments": {"optionz": "", "optionx": "", "gear": "", "flaps": "", "spoilers": "", "brakes": ""},
         "parts": [
             {
