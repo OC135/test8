@@ -1,8 +1,8 @@
 [
   {
-    "comment": "// C-130J-30 (Lockheed Martin). Model: acftc130j2.glb (nose +X, up +Y, right +Z). Origin = CG (com 0). Physics parts are in the GeoFS frame. Gear, door and flap nodes are animated by gearPosition / flapsValue.",
+    "comment": "// C-130J-30 (Lockheed Martin). Model: acftc130j2.glb (nose +X, up +Y, right +Z). Origin = CG (com 0). Physics parts are in the GeoFS frame. Gear, door and flap nodes are animated by gearPosition / flapsValue. Thrust = real thrust (10200 lbf per engine, sea level 80 kt) x 1.104 (KC-135R json 106240 N / real KC-135R 21634 lbf).",
     "mass": 59000,
-    "dragFactor": 4.15,
+    "dragFactor": 5.1,
     "tensorFactor": 0.0042,
     "com": [
       0,
@@ -13,7 +13,7 @@
     "flapsTravelTime": 6,
     "flapsSteps": 2,
     "reverse": true,
-    "zeroThrustAltitude": 51500,
+    "zeroThrustAltitude": 50500,
     "minRPM": 1000,
     "maxRPM": 10000,
     "driveRatio": 0.102,
@@ -659,8 +659,8 @@
       {
         "name": "engine1",
         "type": "engine",
-        "thrust": 41000,
-        "reverseThrust": 24600,
+        "thrust": 50100,
+        "reverseThrust": 30700,
         "forceDirection": "Y",
         "contrail": false,
         "points": {
@@ -674,8 +674,8 @@
       {
         "name": "engine2",
         "type": "engine",
-        "thrust": 41000,
-        "reverseThrust": 24600,
+        "thrust": 50100,
+        "reverseThrust": 30700,
         "forceDirection": "Y",
         "contrail": false,
         "points": {
@@ -689,8 +689,8 @@
       {
         "name": "engine3",
         "type": "engine",
-        "thrust": 41000,
-        "reverseThrust": 24600,
+        "thrust": 50100,
+        "reverseThrust": 30700,
         "forceDirection": "Y",
         "contrail": false,
         "points": {
@@ -704,8 +704,8 @@
       {
         "name": "engine4",
         "type": "engine",
-        "thrust": 41000,
-        "reverseThrust": 24600,
+        "thrust": 50100,
+        "reverseThrust": 30700,
         "forceDirection": "Y",
         "contrail": false,
         "points": {
